@@ -22,5 +22,3 @@ https://github.com/users/Dalifax90/projects/6/views/1
 
 ## Como Jogar (Localmente)
 - Abra o projeto usando o __Godot 4.7.__
-
-
