@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://c05ara7kml0rw"]
+
+[ext_resource type="Script" uid="uid://cjvctox8iyxvs" path="res://player.gd" id="1_1jxqw"]
+[ext_resource type="Texture2D" uid="uid://b26vi561nmwvu" path="res://assets/Assets Alterados/Zombie-Tileset---_0477_Capa-478.png" id="2_dw050"]
+[ext_resource type="Texture2D" uid="uid://bvctdoehuha3x" path="res://assets/Assets Alterados/Zombie-Tileset---_0476_Capa-477.png" id="2_y4r1p"]
+[ext_resource type="Texture2D" uid="uid://y34n6gp850i3" path="res://assets/Assets Alterados/Zombie-Tileset---_0478_Capa-479.png" id="3_b26j0"]
+[ext_resource type="Texture2D" uid="uid://cy4qe03jplo28" path="res://assets/Assets Alterados/Zombie-Tileset---_0483_Capa-484.png" id="4_n7ghd"]
+[ext_resource type="Texture2D" uid="uid://dyq8ldmgj1egl" path="res://assets/Assets Alterados/Zombie-Tileset---_0482_Capa-483.png" id="5_d2wvv"]
+[ext_resource type="Texture2D" uid="uid://oq88wply83ot" path="res://assets/Assets Alterados/Zombie-Tileset---_0484_Capa-485.png" id="5_nvl01"]
+[ext_resource type="Texture2D" uid="uid://yucawlq58ao7" path="res://assets/Assets Alterados/Zombie-Tileset---_0480_Capa-481.png" id="6_ivps1"]
+[ext_resource type="Texture2D" uid="uid://cdfw7of45ckgp" path="res://assets/Assets Alterados/Zombie-Tileset---_0481_Capa-482.png" id="7_urp6f"]
+[ext_resource type="Texture2D" uid="uid://0hrxcsm3kbxr" path="res://assets/Assets Alterados/Zombie-Tileset---_0479_Capa-480.png" id="8_3v2ag"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_7jxve"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_dw050")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_b26j0")
+}],
+"loop": 1,
+"name": &"andarBaixo",
+"speed": 6.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_n7ghd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_nvl01")
+}],
+"loop": 1,
+"name": &"andarCima",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_ivps1")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_urp6f")
+}],
+"loop": 1,
+"name": &"andarHorizontal",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_y4r1p")
+}],
+"loop": 1,
+"name": &"idleBaixo",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_d2wvv")
+}],
+"loop": 1,
+"name": &"idleCima",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("8_3v2ag")
+}],
+"loop": 1,
+"name": &"idleHorizontal",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7jxve"]
+size = Vector2(14, 16)
+
+[node name="Player" type="CharacterBody2D" unique_id=1298007224]
+script = ExtResource("1_1jxqw")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=768841565]
+sprite_frames = SubResource("SpriteFrames_7jxve")
+animation = &"idleCima"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1914036175]
+shape = SubResource("RectangleShape2D_7jxve")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=887752666]
+zoom = Vector2(4, 4)

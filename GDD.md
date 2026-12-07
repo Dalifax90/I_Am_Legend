@@ -15,6 +15,7 @@
 
 ## Controles
 - Utiliza-se o teclado para controlar os movimentos do personagem, e o mouse é utilizado para controlar a mira.
+- Nomes no mapa de entrada: cima, baixo, direita, esquerda.
 
 ## Inimigos
 - Os inimigos são os vampiros
