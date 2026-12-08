@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 @export var velocidade := 60.0
-## Marque se os quadros de "andarHorizontal" mostram o Neville olhando para a direita.
+
 @export var sprite_olha_para_direita := true
 
 @onready var anim: AnimatedSprite2D = $AnimatedSprite2D

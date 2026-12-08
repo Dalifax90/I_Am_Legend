@@ -1,0 +1,67 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="../../../fx/@256/sparks_strip.png" id="1_xe8rk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vffcp"]
+atlas = ExtResource("1_xe8rk")
+region = Rect2(0, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f1mo7"]
+atlas = ExtResource("1_xe8rk")
+region = Rect2(160, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_byivp"]
+atlas = ExtResource("1_xe8rk")
+region = Rect2(320, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7mm2t"]
+atlas = ExtResource("1_xe8rk")
+region = Rect2(480, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vxw61"]
+atlas = ExtResource("1_xe8rk")
+region = Rect2(640, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lec01"]
+atlas = ExtResource("1_xe8rk")
+region = Rect2(800, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_b2kqj"]
+atlas = ExtResource("1_xe8rk")
+region = Rect2(960, 0, 160, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4j0us"]
+atlas = ExtResource("1_xe8rk")
+region = Rect2(1120, 0, 160, 160)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vffcp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f1mo7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_byivp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7mm2t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vxw61")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lec01")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_b2kqj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4j0us")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 16.0
+}]

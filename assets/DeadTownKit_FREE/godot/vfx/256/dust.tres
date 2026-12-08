@@ -1,0 +1,74 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="../../../fx/@256/dust_strip.png" id="1_0x4t2"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_38wmo"]
+atlas = ExtResource("1_0x4t2")
+region = Rect2(0, 0, 320, 224)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1l30q"]
+atlas = ExtResource("1_0x4t2")
+region = Rect2(320, 0, 320, 224)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_msex2"]
+atlas = ExtResource("1_0x4t2")
+region = Rect2(640, 0, 320, 224)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8hpen"]
+atlas = ExtResource("1_0x4t2")
+region = Rect2(960, 0, 320, 224)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dqeuy"]
+atlas = ExtResource("1_0x4t2")
+region = Rect2(1280, 0, 320, 224)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wtsfi"]
+atlas = ExtResource("1_0x4t2")
+region = Rect2(1600, 0, 320, 224)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ron25"]
+atlas = ExtResource("1_0x4t2")
+region = Rect2(1920, 0, 320, 224)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wexry"]
+atlas = ExtResource("1_0x4t2")
+region = Rect2(2240, 0, 320, 224)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_77d16"]
+atlas = ExtResource("1_0x4t2")
+region = Rect2(2560, 0, 320, 224)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_38wmo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1l30q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_msex2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8hpen")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dqeuy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wtsfi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ron25")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wexry")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_77d16")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 14.0
+}]

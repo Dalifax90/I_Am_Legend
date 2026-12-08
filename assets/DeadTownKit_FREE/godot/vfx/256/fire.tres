@@ -1,0 +1,81 @@
+[gd_resource type="SpriteFrames" format=3]
+
+[ext_resource type="Texture2D" path="../../../fx/@256/fire_strip.png" id="1_xckru"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7kxiw"]
+atlas = ExtResource("1_xckru")
+region = Rect2(0, 0, 128, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_msjee"]
+atlas = ExtResource("1_xckru")
+region = Rect2(128, 0, 128, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_obb4c"]
+atlas = ExtResource("1_xckru")
+region = Rect2(256, 0, 128, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gr6se"]
+atlas = ExtResource("1_xckru")
+region = Rect2(384, 0, 128, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1crce"]
+atlas = ExtResource("1_xckru")
+region = Rect2(512, 0, 128, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_38mf8"]
+atlas = ExtResource("1_xckru")
+region = Rect2(640, 0, 128, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mgxla"]
+atlas = ExtResource("1_xckru")
+region = Rect2(768, 0, 128, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rkrd0"]
+atlas = ExtResource("1_xckru")
+region = Rect2(896, 0, 128, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yadv5"]
+atlas = ExtResource("1_xckru")
+region = Rect2(1024, 0, 128, 160)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fqt1j"]
+atlas = ExtResource("1_xckru")
+region = Rect2(1152, 0, 128, 160)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7kxiw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_msjee")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_obb4c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gr6se")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1crce")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_38mf8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mgxla")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rkrd0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yadv5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fqt1j")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 12.0
+}]

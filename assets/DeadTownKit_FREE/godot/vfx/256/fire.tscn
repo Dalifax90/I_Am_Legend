@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="fire.tres" id="1_f2yr1"]
+[ext_resource type="Script" path="../../iso_vfx.gd" id="2_5wwtv"]
+
+[node name="fire" type="AnimatedSprite2D" unique_id=33163762]
+sprite_frames = ExtResource("1_f2yr1")
+autoplay = "default"
+centered = false
+offset = Vector2(-64, -150)
+script = ExtResource("2_5wwtv")

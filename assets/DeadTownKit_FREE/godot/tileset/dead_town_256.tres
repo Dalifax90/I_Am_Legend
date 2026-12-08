@@ -1,0 +1,3821 @@
+[gd_resource type="TileSet" format=3]
+
+[ext_resource type="Texture2D" path="../../tiles/@256/asphalt.png" id="1_8bnpi"]
+[ext_resource type="Texture2D" path="../../tiles/@256/sidewalk.png" id="2_q3oqu"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_dirt_ns.png" id="3_glu0p"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_lot_new.png" id="4_evv4y"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_lot_sw.png" id="5_22mqq"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_lot_nsw.png" id="6_yx2f2"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_lot_esw.png" id="7_4igjd"]
+[ext_resource type="Texture2D" path="../../decals/@256/decal_blood.png" id="8_46820"]
+[ext_resource type="Texture2D" path="../../decals/@256/decal_oil.png" id="9_0p4cg"]
+[ext_resource type="Texture2D" path="../../decals/@256/decal_crack.png" id="10_xe7g7"]
+[ext_resource type="Texture2D" path="../../decals/@256/decal_scorch.png" id="11_8k26l"]
+[ext_resource type="Texture2D" path="../../decals/@256/decal_skid.png" id="12_vcntd"]
+[ext_resource type="Texture2D" path="../../decals/@256/decal_litter.png" id="13_6k1qu"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_dirt_es.png" id="14_bsgsm"]
+[ext_resource type="Texture2D" path="../../decals/@256/road_lane_x.png" id="15_dq6x5"]
+[ext_resource type="Texture2D" path="../../decals/@256/road_lane_y.png" id="16_y5xb2"]
+[ext_resource type="Texture2D" path="../../decals/@256/road_zebra_x.png" id="17_g2hm2"]
+[ext_resource type="Texture2D" path="../../decals/@256/road_zebra_y.png" id="18_mfel8"]
+[ext_resource type="Texture2D" path="../../decals/@256/road_stop_x.png" id="19_m8bjn"]
+[ext_resource type="Texture2D" path="../../decals/@256/road_stop_y.png" id="20_3bodl"]
+[ext_resource type="Texture2D" path="../../decals/@256/road_parking_x.png" id="21_bs1bl"]
+[ext_resource type="Texture2D" path="../../decals/@256/road_parking_y.png" id="22_t51tt"]
+[ext_resource type="Texture2D" path="../../buildings/@256/house_intact.png" id="23_b54o6"]
+[ext_resource type="Texture2D" path="../../buildings/@256/house_damaged.png" id="24_piyhy"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_dirt_nes.png" id="25_ol65y"]
+[ext_resource type="Texture2D" path="../../buildings/@256/house_ruined.png" id="26_hnfmk"]
+[ext_resource type="Texture2D" path="../../buildings/@256/store_intact.png" id="27_ibiq8"]
+[ext_resource type="Texture2D" path="../../buildings/@256/store_damaged.png" id="28_5bx1t"]
+[ext_resource type="Texture2D" path="../../buildings/@256/store_ruined.png" id="29_k3svk"]
+[ext_resource type="Texture2D" path="../../vehicles/@256/car_wreck.png" id="30_fmddc"]
+[ext_resource type="Texture2D" path="../../vehicles/@256/car_burnt.png" id="31_yaq66"]
+[ext_resource type="Texture2D" path="../../vehicles/@256/car_flipped.png" id="32_kend3"]
+[ext_resource type="Texture2D" path="../../props/@256/jersey.png" id="33_xs18d"]
+[ext_resource type="Texture2D" path="../../props/@256/crate_closed.png" id="34_t80wb"]
+[ext_resource type="Texture2D" path="../../props/@256/crate_open.png" id="35_h8q7m"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_dirt_w.png" id="36_2b6ep"]
+[ext_resource type="Texture2D" path="../../props/@256/drum_fire.png" id="37_xhcaj"]
+[ext_resource type="Texture2D" path="../../props/@256/barrels.png" id="38_yyg28"]
+[ext_resource type="Texture2D" path="../../props/@256/rubble.png" id="39_i7el6"]
+[ext_resource type="Texture2D" path="../../props/@256/tyres.png" id="40_xo28u"]
+[ext_resource type="Texture2D" path="../../props/@256/dumpster.png" id="41_523xe"]
+[ext_resource type="Texture2D" path="../../props/@256/lamp_bent.png" id="42_og10p"]
+[ext_resource type="Texture2D" path="../../camp/@256/watchtower.png" id="43_yt7cu"]
+[ext_resource type="Texture2D" path="../../camp/@256/tent.png" id="44_opare"]
+[ext_resource type="Texture2D" path="../../camp/@256/spikes.png" id="45_fjndu"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_post.png" id="46_m6pq3"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_dirt_nw.png" id="47_hkvdj"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_n.png" id="48_lwe5k"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_e.png" id="49_nihqs"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_s.png" id="50_2hym7"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_w.png" id="51_xno2s"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_ew.png" id="52_wutkj"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_ns.png" id="53_53r3j"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_ne.png" id="54_2wryh"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_es.png" id="55_m1gmo"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_sw.png" id="56_xc4yx"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_nw.png" id="57_4djrh"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_dirt_ew.png" id="58_0ew1e"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_nes.png" id="59_lc8po"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_esw.png" id="60_jluoc"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_nsw.png" id="61_grrs1"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_new.png" id="62_6pryc"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_nesw.png" id="63_b3ma0"]
+[ext_resource type="Texture2D" path="../../barricades/@256/sand_post.png" id="64_agp3u"]
+[ext_resource type="Texture2D" path="../../barricades/@256/sand_n.png" id="65_fjcn0"]
+[ext_resource type="Texture2D" path="../../barricades/@256/sand_e.png" id="66_w4ykr"]
+[ext_resource type="Texture2D" path="../../barricades/@256/sand_s.png" id="67_njds8"]
+[ext_resource type="Texture2D" path="../../barricades/@256/sand_w.png" id="68_rwb10"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_dirt_new.png" id="69_lc2ya"]
+[ext_resource type="Texture2D" path="../../barricades/@256/sand_ew.png" id="70_sjybq"]
+[ext_resource type="Texture2D" path="../../barricades/@256/sand_ns.png" id="71_37e2n"]
+[ext_resource type="Texture2D" path="../../barricades/@256/sand_ne.png" id="72_ni3bm"]
+[ext_resource type="Texture2D" path="../../barricades/@256/sand_es.png" id="73_qpfay"]
+[ext_resource type="Texture2D" path="../../barricades/@256/sand_sw.png" id="74_03frr"]
+[ext_resource type="Texture2D" path="../../barricades/@256/sand_nw.png" id="75_2ss7b"]
+[ext_resource type="Texture2D" path="../../barricades/@256/sand_nes.png" id="76_c1txk"]
+[ext_resource type="Texture2D" path="../../barricades/@256/sand_esw.png" id="77_se4e8"]
+[ext_resource type="Texture2D" path="../../barricades/@256/sand_nsw.png" id="78_ejx1c"]
+[ext_resource type="Texture2D" path="../../barricades/@256/sand_new.png" id="79_hmcfi"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_dirt_sw.png" id="80_e2xbn"]
+[ext_resource type="Texture2D" path="../../barricades/@256/sand_nesw.png" id="81_bb48o"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_post.png" id="82_8er65"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_n.png" id="83_yw0vq"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_e.png" id="84_l0qrt"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_s.png" id="85_o068h"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_w.png" id="86_8are8"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_ew.png" id="87_bq4ms"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_ns.png" id="88_rpdef"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_ne.png" id="89_5apii"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_es.png" id="90_2mkud"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_dirt_nsw.png" id="91_ksank"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_sw.png" id="92_fd5qa"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_nw.png" id="93_1xiig"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_nes.png" id="94_f8mrj"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_esw.png" id="95_8587w"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_nsw.png" id="96_dibh6"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_new.png" id="97_wu6kl"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_nesw.png" id="98_e37l1"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_gate_x.png" id="99_35e33"]
+[ext_resource type="Texture2D" path="../../barricades/@256/plank_gate_y.png" id="100_vp3h4"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_gate_x.png" id="101_cusos"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_dirt_esw.png" id="102_mmgik"]
+[ext_resource type="Texture2D" path="../../barricades/@256/chain_gate_y.png" id="103_ivino"]
+[ext_resource type="Texture2D" path="../../tiles/@256/grass.png" id="104_qaenq"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_rubble_n.png" id="105_ub60d"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_rubble_e.png" id="106_bcsie"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_rubble_ne.png" id="107_lmxsf"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_rubble_s.png" id="108_88eis"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_rubble_ns.png" id="109_xsvsh"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_rubble_es.png" id="110_au83g"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_rubble_nes.png" id="111_behs6"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_rubble_w.png" id="112_dlmb0"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_rubble_nw.png" id="113_qq5pi"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_rubble_ew.png" id="114_ukftx"]
+[ext_resource type="Texture2D" path="../../tiles/@256/dirt.png" id="115_pg0ky"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_rubble_new.png" id="116_yxbko"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_rubble_sw.png" id="117_0d1ur"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_rubble_nsw.png" id="118_t7pw7"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_rubble_esw.png" id="119_8mikm"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_sidewalk_n.png" id="120_xqsuv"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_sidewalk_e.png" id="121_c4f46"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_sidewalk_ne.png" id="122_qpon5"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_sidewalk_s.png" id="123_4lmvo"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_sidewalk_ns.png" id="124_j26ff"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_sidewalk_es.png" id="125_ymxia"]
+[ext_resource type="Texture2D" path="../../tiles/@256/rubble.png" id="126_6mxf2"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_sidewalk_nes.png" id="127_67s28"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_sidewalk_w.png" id="128_3wpsx"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_sidewalk_nw.png" id="129_p0pcq"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_sidewalk_ew.png" id="130_xmvxo"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_sidewalk_new.png" id="131_tlp32"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_sidewalk_sw.png" id="132_2rrjk"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_sidewalk_nsw.png" id="133_ia14o"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_sidewalk_esw.png" id="134_yxjat"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_sidewalk_asphalt_n.png" id="135_8h2gw"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_sidewalk_asphalt_e.png" id="136_p8x5k"]
+[ext_resource type="Texture2D" path="../../tiles/@256/lot.png" id="137_afwg4"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_sidewalk_asphalt_ne.png" id="138_wpkf3"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_sidewalk_asphalt_s.png" id="139_7vhem"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_sidewalk_asphalt_ns.png" id="140_u5msc"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_sidewalk_asphalt_es.png" id="141_ycpba"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_sidewalk_asphalt_nes.png" id="142_i44yu"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_sidewalk_asphalt_w.png" id="143_p02o1"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_sidewalk_asphalt_nw.png" id="144_mpsjq"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_sidewalk_asphalt_ew.png" id="145_2iyx2"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_sidewalk_asphalt_new.png" id="146_mgfl1"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_sidewalk_asphalt_sw.png" id="147_k70qw"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_dirt_n.png" id="148_0rimu"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_sidewalk_asphalt_nsw.png" id="149_dudvf"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_sidewalk_asphalt_esw.png" id="150_e0pes"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_asphalt_n.png" id="151_ipxa5"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_asphalt_e.png" id="152_eiwg4"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_asphalt_ne.png" id="153_fsotp"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_asphalt_s.png" id="154_3hv8v"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_asphalt_ns.png" id="155_32y6f"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_asphalt_es.png" id="156_n4ksn"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_asphalt_nes.png" id="157_b4eds"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_asphalt_w.png" id="158_11rdj"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_dirt_e.png" id="159_almc0"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_asphalt_nw.png" id="160_cw2b1"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_asphalt_ew.png" id="161_sp4mp"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_asphalt_new.png" id="162_t4cvt"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_asphalt_sw.png" id="163_sgn3t"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_asphalt_nsw.png" id="164_2cvjg"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_asphalt_esw.png" id="165_nt41b"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_dirt_rubble_n.png" id="166_4yk10"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_dirt_rubble_e.png" id="167_43pfy"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_dirt_rubble_ne.png" id="168_klq88"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_dirt_rubble_s.png" id="169_saym6"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_dirt_ne.png" id="170_6cct0"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_dirt_rubble_ns.png" id="171_43wj3"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_dirt_rubble_es.png" id="172_hwgdo"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_dirt_rubble_nes.png" id="173_u10oy"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_dirt_rubble_w.png" id="174_5fo07"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_dirt_rubble_nw.png" id="175_2a0uf"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_dirt_rubble_ew.png" id="176_2nyqx"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_dirt_rubble_new.png" id="177_oa7ia"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_dirt_rubble_sw.png" id="178_iu0ge"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_dirt_rubble_nsw.png" id="179_u8dwr"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_dirt_rubble_esw.png" id="180_x0wxb"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_dirt_s.png" id="181_enkna"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_lot_n.png" id="182_as1a4"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_lot_e.png" id="183_aqkx4"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_lot_ne.png" id="184_wm1x5"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_lot_s.png" id="185_ybqmx"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_lot_ns.png" id="186_xshgb"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_lot_es.png" id="187_u4yto"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_lot_nes.png" id="188_rmaeb"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_lot_w.png" id="189_kqhbg"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_lot_nw.png" id="190_ttseq"]
+[ext_resource type="Texture2D" path="../../tiles/@256/at_grass_lot_ew.png" id="191_0nlcj"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t46yc"]
+resource_name = "asphalt"
+texture = ExtResource("1_8bnpi")
+texture_region_size = Vector2i(256, 128)
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 0
+0:0/0/terrains_peering_bit/bottom_corner = 0
+0:0/0/terrains_peering_bit/left_corner = 0
+0:0/0/terrains_peering_bit/top_corner = 0
+0:0/0/custom_data_0 = "asphalt"
+0:0/0/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yssgh"]
+resource_name = "sidewalk"
+texture = ExtResource("2_q3oqu")
+texture_region_size = Vector2i(256, 128)
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/right_corner = 1
+0:0/0/terrains_peering_bit/bottom_corner = 1
+0:0/0/terrains_peering_bit/left_corner = 1
+0:0/0/terrains_peering_bit/top_corner = 1
+0:0/0/custom_data_0 = "sidewalk"
+0:0/0/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vgrmf"]
+resource_name = "at_grass_dirt_ns"
+texture = ExtResource("3_glu0p")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 3
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 3
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 3
+0:0/0/custom_data_0 = "at_grass_dirt_ns"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 3
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 3
+0:0/1/custom_data_0 = "at_grass_dirt_ns"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2t53p"]
+resource_name = "at_grass_lot_new"
+texture = ExtResource("4_evv4y")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 5
+0:0/0/terrains_peering_bit/right_corner = 5
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 5
+0:0/0/terrains_peering_bit/top_corner = 5
+0:0/0/custom_data_0 = "at_grass_lot_new"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 5
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 5
+0:0/1/terrains_peering_bit/top_corner = 5
+0:0/1/custom_data_0 = "at_grass_lot_new"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ab8g5"]
+resource_name = "at_grass_lot_sw"
+texture = ExtResource("5_22mqq")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 5
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 5
+0:0/0/terrains_peering_bit/left_corner = 5
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_lot_sw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 5
+0:0/1/terrains_peering_bit/left_corner = 5
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_lot_sw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8ut7s"]
+resource_name = "at_grass_lot_nsw"
+texture = ExtResource("6_yx2f2")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 5
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 5
+0:0/0/terrains_peering_bit/left_corner = 5
+0:0/0/terrains_peering_bit/top_corner = 5
+0:0/0/custom_data_0 = "at_grass_lot_nsw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 5
+0:0/1/terrains_peering_bit/left_corner = 5
+0:0/1/terrains_peering_bit/top_corner = 5
+0:0/1/custom_data_0 = "at_grass_lot_nsw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_khugl"]
+resource_name = "at_grass_lot_esw"
+texture = ExtResource("7_4igjd")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 5
+0:0/0/terrains_peering_bit/right_corner = 5
+0:0/0/terrains_peering_bit/bottom_corner = 5
+0:0/0/terrains_peering_bit/left_corner = 5
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_lot_esw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 5
+0:0/1/terrains_peering_bit/bottom_corner = 5
+0:0/1/terrains_peering_bit/left_corner = 5
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_lot_esw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wemrq"]
+resource_name = "decal_blood"
+texture = ExtResource("8_46820")
+texture_region_size = Vector2i(230, 115)
+0:0/0 = 0
+0:0/0/custom_data_0 = "decal_blood"
+0:0/0/custom_data_1 = "decals"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_at5u2"]
+resource_name = "decal_oil"
+texture = ExtResource("9_0p4cg")
+texture_region_size = Vector2i(205, 102)
+0:0/0 = 0
+0:0/0/custom_data_0 = "decal_oil"
+0:0/0/custom_data_1 = "decals"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_74f7g"]
+resource_name = "decal_crack"
+texture = ExtResource("10_xe7g7")
+texture_region_size = Vector2i(358, 179)
+0:0/0 = 0
+0:0/0/custom_data_0 = "decal_crack"
+0:0/0/custom_data_1 = "decals"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_il8hg"]
+resource_name = "decal_scorch"
+texture = ExtResource("11_8k26l")
+texture_region_size = Vector2i(333, 166)
+0:0/0 = 0
+0:0/0/custom_data_0 = "decal_scorch"
+0:0/0/custom_data_1 = "decals"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mymcy"]
+resource_name = "decal_skid"
+texture = ExtResource("12_vcntd")
+texture_region_size = Vector2i(410, 205)
+0:0/0 = 0
+0:0/0/custom_data_0 = "decal_skid"
+0:0/0/custom_data_1 = "decals"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_c1bii"]
+resource_name = "decal_litter"
+texture = ExtResource("13_6k1qu")
+texture_region_size = Vector2i(256, 128)
+0:0/0 = 0
+0:0/0/custom_data_0 = "decal_litter"
+0:0/0/custom_data_1 = "decals"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cjkth"]
+resource_name = "at_grass_dirt_es"
+texture = ExtResource("14_bsgsm")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 3
+0:0/0/terrains_peering_bit/right_corner = 3
+0:0/0/terrains_peering_bit/bottom_corner = 3
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_dirt_es"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 3
+0:0/1/terrains_peering_bit/bottom_corner = 3
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_dirt_es"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yxtrm"]
+resource_name = "road_lane_x"
+texture = ExtResource("15_dq6x5")
+texture_region_size = Vector2i(256, 128)
+0:0/0 = 0
+0:0/0/custom_data_0 = "road_lane_x"
+0:0/0/custom_data_1 = "road_marking"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s1bp8"]
+resource_name = "road_lane_y"
+texture = ExtResource("16_y5xb2")
+texture_region_size = Vector2i(256, 128)
+0:0/0 = 0
+0:0/0/custom_data_0 = "road_lane_y"
+0:0/0/custom_data_1 = "road_marking"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ivojm"]
+resource_name = "road_zebra_x"
+texture = ExtResource("17_g2hm2")
+texture_region_size = Vector2i(256, 128)
+0:0/0 = 0
+0:0/0/custom_data_0 = "road_zebra_x"
+0:0/0/custom_data_1 = "road_marking"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_enfvt"]
+resource_name = "road_zebra_y"
+texture = ExtResource("18_mfel8")
+texture_region_size = Vector2i(256, 128)
+0:0/0 = 0
+0:0/0/custom_data_0 = "road_zebra_y"
+0:0/0/custom_data_1 = "road_marking"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6rnan"]
+resource_name = "road_stop_x"
+texture = ExtResource("19_m8bjn")
+texture_region_size = Vector2i(256, 128)
+0:0/0 = 0
+0:0/0/custom_data_0 = "road_stop_x"
+0:0/0/custom_data_1 = "road_marking"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gr8ss"]
+resource_name = "road_stop_y"
+texture = ExtResource("20_3bodl")
+texture_region_size = Vector2i(256, 128)
+0:0/0 = 0
+0:0/0/custom_data_0 = "road_stop_y"
+0:0/0/custom_data_1 = "road_marking"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tvub5"]
+resource_name = "road_parking_x"
+texture = ExtResource("21_bs1bl")
+texture_region_size = Vector2i(256, 128)
+0:0/0 = 0
+0:0/0/custom_data_0 = "road_parking_x"
+0:0/0/custom_data_1 = "road_marking"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1gh3l"]
+resource_name = "road_parking_y"
+texture = ExtResource("22_t51tt")
+texture_region_size = Vector2i(256, 128)
+0:0/0 = 0
+0:0/0/custom_data_0 = "road_parking_y"
+0:0/0/custom_data_1 = "road_marking"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sy8sk"]
+resource_name = "house_intact"
+texture = ExtResource("23_b54o6")
+texture_region_size = Vector2i(674, 460)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 130)
+0:0/0/y_sort_origin = -64
+0:0/0/custom_data_0 = "house_intact"
+0:0/0/custom_data_1 = "buildings"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_v5pey"]
+resource_name = "house_damaged"
+texture = ExtResource("24_piyhy")
+texture_region_size = Vector2i(678, 461)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 131)
+0:0/0/y_sort_origin = -64
+0:0/0/custom_data_0 = "house_damaged"
+0:0/0/custom_data_1 = "buildings"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g7ch2"]
+resource_name = "at_grass_dirt_nes"
+texture = ExtResource("25_ol65y")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 3
+0:0/0/terrains_peering_bit/right_corner = 3
+0:0/0/terrains_peering_bit/bottom_corner = 3
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 3
+0:0/0/custom_data_0 = "at_grass_dirt_nes"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 3
+0:0/1/terrains_peering_bit/bottom_corner = 3
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 3
+0:0/1/custom_data_0 = "at_grass_dirt_nes"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m2sd6"]
+resource_name = "house_ruined"
+texture = ExtResource("26_hnfmk")
+texture_region_size = Vector2i(656, 432)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 116)
+0:0/0/y_sort_origin = -64
+0:0/0/custom_data_0 = "house_ruined"
+0:0/0/custom_data_1 = "buildings"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_b685b"]
+resource_name = "store_intact"
+texture = ExtResource("27_ibiq8")
+texture_region_size = Vector2i(678, 505)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 153)
+0:0/0/y_sort_origin = -64
+0:0/0/custom_data_0 = "store_intact"
+0:0/0/custom_data_1 = "buildings"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vfuq0"]
+resource_name = "store_damaged"
+texture = ExtResource("28_5bx1t")
+texture_region_size = Vector2i(678, 503)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 152)
+0:0/0/y_sort_origin = -64
+0:0/0/custom_data_0 = "store_damaged"
+0:0/0/custom_data_1 = "buildings"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_syk87"]
+resource_name = "store_ruined"
+texture = ExtResource("29_k3svk")
+texture_region_size = Vector2i(660, 461)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 131)
+0:0/0/y_sort_origin = -64
+0:0/0/custom_data_0 = "store_ruined"
+0:0/0/custom_data_1 = "buildings"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7wxwg"]
+resource_name = "car_wreck"
+texture = ExtResource("30_fmddc")
+texture_region_size = Vector2i(424, 278)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 39)
+0:0/0/y_sort_origin = -32
+0:0/0/custom_data_0 = "car_wreck"
+0:0/0/custom_data_1 = "vehicles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t8rml"]
+resource_name = "car_burnt"
+texture = ExtResource("31_yaq66")
+texture_region_size = Vector2i(454, 263)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 32)
+0:0/0/y_sort_origin = -32
+0:0/0/custom_data_0 = "car_burnt"
+0:0/0/custom_data_1 = "vehicles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7dorr"]
+resource_name = "car_flipped"
+texture = ExtResource("32_kend3")
+texture_region_size = Vector2i(452, 291)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 46)
+0:0/0/y_sort_origin = -32
+0:0/0/custom_data_0 = "car_flipped"
+0:0/0/custom_data_1 = "vehicles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xabni"]
+resource_name = "jersey"
+texture = ExtResource("33_xs18d")
+texture_region_size = Vector2i(258, 205)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 3)
+0:0/0/custom_data_0 = "jersey"
+0:0/0/custom_data_1 = "props"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j6hr0"]
+resource_name = "crate_closed"
+texture = ExtResource("34_t80wb")
+texture_region_size = Vector2i(254, 217)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 9)
+0:0/0/custom_data_0 = "crate_closed"
+0:0/0/custom_data_1 = "props"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xoiqt"]
+resource_name = "crate_open"
+texture = ExtResource("35_h8q7m")
+texture_region_size = Vector2i(262, 238)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 19)
+0:0/0/custom_data_0 = "crate_open"
+0:0/0/custom_data_1 = "props"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5ecs4"]
+resource_name = "at_grass_dirt_w"
+texture = ExtResource("36_2b6ep")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 3
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 3
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_dirt_w"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 3
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_dirt_w"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dhhq7"]
+resource_name = "drum_fire"
+texture = ExtResource("37_xhcaj")
+texture_region_size = Vector2i(150, 243)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 22)
+0:0/0/custom_data_0 = "drum_fire"
+0:0/0/custom_data_1 = "props"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g6jxj"]
+resource_name = "barrels"
+texture = ExtResource("38_yyg28")
+texture_region_size = Vector2i(228, 215)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 8)
+0:0/0/custom_data_0 = "barrels"
+0:0/0/custom_data_1 = "props"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bevnr"]
+resource_name = "rubble"
+texture = ExtResource("39_i7el6")
+texture_region_size = Vector2i(190, 208)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 4)
+0:0/0/custom_data_0 = "rubble"
+0:0/0/custom_data_1 = "props"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_gufpc"]
+resource_name = "tyres"
+texture = ExtResource("40_xo28u")
+texture_region_size = Vector2i(114, 172)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, -14)
+0:0/0/custom_data_0 = "tyres"
+0:0/0/custom_data_1 = "props"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5bglu"]
+resource_name = "dumpster"
+texture = ExtResource("41_523xe")
+texture_region_size = Vector2i(236, 249)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 25)
+0:0/0/custom_data_0 = "dumpster"
+0:0/0/custom_data_1 = "props"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tlhos"]
+resource_name = "lamp_bent"
+texture = ExtResource("42_og10p")
+texture_region_size = Vector2i(150, 305)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 53)
+0:0/0/custom_data_0 = "lamp_bent"
+0:0/0/custom_data_1 = "props"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_oqmtr"]
+resource_name = "watchtower"
+texture = ExtResource("43_yt7cu")
+texture_region_size = Vector2i(286, 466)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 133)
+0:0/0/custom_data_0 = "watchtower"
+0:0/0/custom_data_1 = "camp"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lbyq6"]
+resource_name = "tent"
+texture = ExtResource("44_opare")
+texture_region_size = Vector2i(474, 353)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 77)
+0:0/0/y_sort_origin = -64
+0:0/0/custom_data_0 = "tent"
+0:0/0/custom_data_1 = "camp"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xtcie"]
+resource_name = "spikes"
+texture = ExtResource("45_fjndu")
+texture_region_size = Vector2i(302, 245)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 23)
+0:0/0/custom_data_0 = "spikes"
+0:0/0/custom_data_1 = "camp"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_b1ejo"]
+resource_name = "plank_post"
+texture = ExtResource("46_m6pq3")
+texture_region_size = Vector2i(34, 245)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 23)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 0
+0:0/0/custom_data_0 = "plank_post"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bpdfy"]
+resource_name = "at_grass_dirt_nw"
+texture = ExtResource("47_hkvdj")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 3
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 3
+0:0/0/terrains_peering_bit/top_corner = 3
+0:0/0/custom_data_0 = "at_grass_dirt_nw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 3
+0:0/1/terrains_peering_bit/top_corner = 3
+0:0/1/custom_data_0 = "at_grass_dirt_nw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_y4juq"]
+resource_name = "plank_n"
+texture = ExtResource("48_lwe5k")
+texture_region_size = Vector2i(264, 276)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 38)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/top_right_side = 0
+0:0/0/custom_data_0 = "plank_n"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4tmcw"]
+resource_name = "plank_e"
+texture = ExtResource("49_nihqs")
+texture_region_size = Vector2i(266, 245)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 23)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/bottom_right_side = 0
+0:0/0/custom_data_0 = "plank_e"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3w7wq"]
+resource_name = "plank_s"
+texture = ExtResource("50_2hym7")
+texture_region_size = Vector2i(172, 245)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 23)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/bottom_left_side = 0
+0:0/0/custom_data_0 = "plank_s"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lfkko"]
+resource_name = "plank_w"
+texture = ExtResource("51_xno2s")
+texture_region_size = Vector2i(178, 277)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 39)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/top_left_side = 0
+0:0/0/custom_data_0 = "plank_w"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_21lfy"]
+resource_name = "plank_ew"
+texture = ExtResource("52_wutkj")
+texture_region_size = Vector2i(266, 277)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 39)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/bottom_right_side = 0
+0:0/0/terrains_peering_bit/top_left_side = 0
+0:0/0/custom_data_0 = "plank_ew"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4yrax"]
+resource_name = "plank_ns"
+texture = ExtResource("53_53r3j")
+texture_region_size = Vector2i(264, 276)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 38)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/bottom_left_side = 0
+0:0/0/terrains_peering_bit/top_right_side = 0
+0:0/0/custom_data_0 = "plank_ns"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xl5xi"]
+resource_name = "plank_ne"
+texture = ExtResource("54_2wryh")
+texture_region_size = Vector2i(266, 276)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 38)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/bottom_right_side = 0
+0:0/0/terrains_peering_bit/top_right_side = 0
+0:0/0/custom_data_0 = "plank_ne"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_taq0l"]
+resource_name = "plank_es"
+texture = ExtResource("55_m1gmo")
+texture_region_size = Vector2i(266, 245)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 23)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/bottom_right_side = 0
+0:0/0/terrains_peering_bit/bottom_left_side = 0
+0:0/0/custom_data_0 = "plank_es"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ixlhc"]
+resource_name = "plank_sw"
+texture = ExtResource("56_xc4yx")
+texture_region_size = Vector2i(178, 277)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 39)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/bottom_left_side = 0
+0:0/0/terrains_peering_bit/top_left_side = 0
+0:0/0/custom_data_0 = "plank_sw"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2smm3"]
+resource_name = "plank_nw"
+texture = ExtResource("57_4djrh")
+texture_region_size = Vector2i(264, 277)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 39)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/top_left_side = 0
+0:0/0/terrains_peering_bit/top_right_side = 0
+0:0/0/custom_data_0 = "plank_nw"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ctl4w"]
+resource_name = "at_grass_dirt_ew"
+texture = ExtResource("58_0ew1e")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 3
+0:0/0/terrains_peering_bit/right_corner = 3
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 3
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_dirt_ew"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 3
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 3
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_dirt_ew"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7xewu"]
+resource_name = "plank_nes"
+texture = ExtResource("59_lc8po")
+texture_region_size = Vector2i(266, 276)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 38)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/bottom_right_side = 0
+0:0/0/terrains_peering_bit/bottom_left_side = 0
+0:0/0/terrains_peering_bit/top_right_side = 0
+0:0/0/custom_data_0 = "plank_nes"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s65or"]
+resource_name = "plank_esw"
+texture = ExtResource("60_jluoc")
+texture_region_size = Vector2i(266, 277)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 39)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/bottom_right_side = 0
+0:0/0/terrains_peering_bit/bottom_left_side = 0
+0:0/0/terrains_peering_bit/top_left_side = 0
+0:0/0/custom_data_0 = "plank_esw"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hegl4"]
+resource_name = "plank_nsw"
+texture = ExtResource("61_grrs1")
+texture_region_size = Vector2i(264, 277)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 39)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/bottom_left_side = 0
+0:0/0/terrains_peering_bit/top_left_side = 0
+0:0/0/terrains_peering_bit/top_right_side = 0
+0:0/0/custom_data_0 = "plank_nsw"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ysy7g"]
+resource_name = "plank_new"
+texture = ExtResource("62_6pryc")
+texture_region_size = Vector2i(266, 277)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 39)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/bottom_right_side = 0
+0:0/0/terrains_peering_bit/top_left_side = 0
+0:0/0/terrains_peering_bit/top_right_side = 0
+0:0/0/custom_data_0 = "plank_new"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_og421"]
+resource_name = "plank_nesw"
+texture = ExtResource("63_b3ma0")
+texture_region_size = Vector2i(266, 277)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 39)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/bottom_right_side = 0
+0:0/0/terrains_peering_bit/bottom_left_side = 0
+0:0/0/terrains_peering_bit/top_left_side = 0
+0:0/0/terrains_peering_bit/top_right_side = 0
+0:0/0/custom_data_0 = "plank_nesw"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g6tkn"]
+resource_name = "sand_post"
+texture = ExtResource("64_agp3u")
+texture_region_size = Vector2i(140, 174)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, -13)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 1
+0:0/0/custom_data_0 = "sand_post"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yswhy"]
+resource_name = "sand_n"
+texture = ExtResource("65_fjcn0")
+texture_region_size = Vector2i(254, 211)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 6)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/top_right_side = 1
+0:0/0/custom_data_0 = "sand_n"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qixsm"]
+resource_name = "sand_e"
+texture = ExtResource("66_w4ykr")
+texture_region_size = Vector2i(262, 197)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, -2)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/bottom_right_side = 1
+0:0/0/custom_data_0 = "sand_e"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_v72qf"]
+resource_name = "sand_s"
+texture = ExtResource("67_njds8")
+texture_region_size = Vector2i(186, 197)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, -2)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/bottom_left_side = 1
+0:0/0/custom_data_0 = "sand_s"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2s002"]
+resource_name = "sand_w"
+texture = ExtResource("68_rwb10")
+texture_region_size = Vector2i(186, 212)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 6)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/top_left_side = 1
+0:0/0/custom_data_0 = "sand_w"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vxfdc"]
+resource_name = "at_grass_dirt_new"
+texture = ExtResource("69_lc2ya")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 3
+0:0/0/terrains_peering_bit/right_corner = 3
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 3
+0:0/0/terrains_peering_bit/top_corner = 3
+0:0/0/custom_data_0 = "at_grass_dirt_new"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 3
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 3
+0:0/1/terrains_peering_bit/top_corner = 3
+0:0/1/custom_data_0 = "at_grass_dirt_new"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fqf4a"]
+resource_name = "sand_ew"
+texture = ExtResource("70_sjybq")
+texture_region_size = Vector2i(262, 212)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 6)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/bottom_right_side = 1
+0:0/0/terrains_peering_bit/top_left_side = 1
+0:0/0/custom_data_0 = "sand_ew"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_le4gv"]
+resource_name = "sand_ns"
+texture = ExtResource("71_37e2n")
+texture_region_size = Vector2i(254, 211)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 6)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/bottom_left_side = 1
+0:0/0/terrains_peering_bit/top_right_side = 1
+0:0/0/custom_data_0 = "sand_ns"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yb4m3"]
+resource_name = "sand_ne"
+texture = ExtResource("72_ni3bm")
+texture_region_size = Vector2i(262, 211)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 6)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/bottom_right_side = 1
+0:0/0/terrains_peering_bit/top_right_side = 1
+0:0/0/custom_data_0 = "sand_ne"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_kqa2i"]
+resource_name = "sand_es"
+texture = ExtResource("73_qpfay")
+texture_region_size = Vector2i(262, 197)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, -2)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/bottom_right_side = 1
+0:0/0/terrains_peering_bit/bottom_left_side = 1
+0:0/0/custom_data_0 = "sand_es"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_omtly"]
+resource_name = "sand_sw"
+texture = ExtResource("74_03frr")
+texture_region_size = Vector2i(186, 212)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 6)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/bottom_left_side = 1
+0:0/0/terrains_peering_bit/top_left_side = 1
+0:0/0/custom_data_0 = "sand_sw"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_alaq5"]
+resource_name = "sand_nw"
+texture = ExtResource("75_2ss7b")
+texture_region_size = Vector2i(254, 212)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 6)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/top_left_side = 1
+0:0/0/terrains_peering_bit/top_right_side = 1
+0:0/0/custom_data_0 = "sand_nw"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_v5nne"]
+resource_name = "sand_nes"
+texture = ExtResource("76_c1txk")
+texture_region_size = Vector2i(262, 211)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 6)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/bottom_right_side = 1
+0:0/0/terrains_peering_bit/bottom_left_side = 1
+0:0/0/terrains_peering_bit/top_right_side = 1
+0:0/0/custom_data_0 = "sand_nes"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_45s2h"]
+resource_name = "sand_esw"
+texture = ExtResource("77_se4e8")
+texture_region_size = Vector2i(262, 212)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 6)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/bottom_right_side = 1
+0:0/0/terrains_peering_bit/bottom_left_side = 1
+0:0/0/terrains_peering_bit/top_left_side = 1
+0:0/0/custom_data_0 = "sand_esw"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qthk1"]
+resource_name = "sand_nsw"
+texture = ExtResource("78_ejx1c")
+texture_region_size = Vector2i(254, 212)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 6)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/bottom_left_side = 1
+0:0/0/terrains_peering_bit/top_left_side = 1
+0:0/0/terrains_peering_bit/top_right_side = 1
+0:0/0/custom_data_0 = "sand_nsw"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_coyhl"]
+resource_name = "sand_new"
+texture = ExtResource("79_hmcfi")
+texture_region_size = Vector2i(262, 212)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 6)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/bottom_right_side = 1
+0:0/0/terrains_peering_bit/top_left_side = 1
+0:0/0/terrains_peering_bit/top_right_side = 1
+0:0/0/custom_data_0 = "sand_new"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nmfka"]
+resource_name = "at_grass_dirt_sw"
+texture = ExtResource("80_e2xbn")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 3
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 3
+0:0/0/terrains_peering_bit/left_corner = 3
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_dirt_sw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 3
+0:0/1/terrains_peering_bit/left_corner = 3
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_dirt_sw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_eau7v"]
+resource_name = "sand_nesw"
+texture = ExtResource("81_bb48o")
+texture_region_size = Vector2i(262, 212)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 6)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/bottom_right_side = 1
+0:0/0/terrains_peering_bit/bottom_left_side = 1
+0:0/0/terrains_peering_bit/top_left_side = 1
+0:0/0/terrains_peering_bit/top_right_side = 1
+0:0/0/custom_data_0 = "sand_nesw"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_di3vd"]
+resource_name = "chain_post"
+texture = ExtResource("82_8er65")
+texture_region_size = Vector2i(34, 247)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 24)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 2
+0:0/0/custom_data_0 = "chain_post"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8ygmb"]
+resource_name = "chain_n"
+texture = ExtResource("83_yw0vq")
+texture_region_size = Vector2i(172, 288)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 44)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 2
+0:0/0/terrains_peering_bit/top_right_side = 2
+0:0/0/custom_data_0 = "chain_n"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5gh6p"]
+resource_name = "chain_e"
+texture = ExtResource("84_l0qrt")
+texture_region_size = Vector2i(170, 251)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 26)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 2
+0:0/0/terrains_peering_bit/bottom_right_side = 2
+0:0/0/custom_data_0 = "chain_e"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_qjnbx"]
+resource_name = "chain_s"
+texture = ExtResource("85_o068h")
+texture_region_size = Vector2i(166, 247)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 24)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 2
+0:0/0/terrains_peering_bit/bottom_left_side = 2
+0:0/0/custom_data_0 = "chain_s"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_f15hc"]
+resource_name = "chain_w"
+texture = ExtResource("86_8are8")
+texture_region_size = Vector2i(166, 279)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 40)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 2
+0:0/0/terrains_peering_bit/top_left_side = 2
+0:0/0/custom_data_0 = "chain_w"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_eo3bk"]
+resource_name = "chain_ew"
+texture = ExtResource("87_bq4ms")
+texture_region_size = Vector2i(170, 279)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 40)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 2
+0:0/0/terrains_peering_bit/bottom_right_side = 2
+0:0/0/terrains_peering_bit/top_left_side = 2
+0:0/0/custom_data_0 = "chain_ew"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t4t8n"]
+resource_name = "chain_ns"
+texture = ExtResource("88_rpdef")
+texture_region_size = Vector2i(172, 288)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 44)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 2
+0:0/0/terrains_peering_bit/bottom_left_side = 2
+0:0/0/terrains_peering_bit/top_right_side = 2
+0:0/0/custom_data_0 = "chain_ns"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yjsal"]
+resource_name = "chain_ne"
+texture = ExtResource("89_5apii")
+texture_region_size = Vector2i(172, 288)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 44)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 2
+0:0/0/terrains_peering_bit/bottom_right_side = 2
+0:0/0/terrains_peering_bit/top_right_side = 2
+0:0/0/custom_data_0 = "chain_ne"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t331l"]
+resource_name = "chain_es"
+texture = ExtResource("90_2mkud")
+texture_region_size = Vector2i(170, 251)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 26)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 2
+0:0/0/terrains_peering_bit/bottom_right_side = 2
+0:0/0/terrains_peering_bit/bottom_left_side = 2
+0:0/0/custom_data_0 = "chain_es"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2qnw6"]
+resource_name = "at_grass_dirt_nsw"
+texture = ExtResource("91_ksank")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 3
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 3
+0:0/0/terrains_peering_bit/left_corner = 3
+0:0/0/terrains_peering_bit/top_corner = 3
+0:0/0/custom_data_0 = "at_grass_dirt_nsw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 3
+0:0/1/terrains_peering_bit/left_corner = 3
+0:0/1/terrains_peering_bit/top_corner = 3
+0:0/1/custom_data_0 = "at_grass_dirt_nsw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_i44x2"]
+resource_name = "chain_sw"
+texture = ExtResource("92_fd5qa")
+texture_region_size = Vector2i(166, 279)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 40)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 2
+0:0/0/terrains_peering_bit/bottom_left_side = 2
+0:0/0/terrains_peering_bit/top_left_side = 2
+0:0/0/custom_data_0 = "chain_sw"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_i2hp8"]
+resource_name = "chain_nw"
+texture = ExtResource("93_1xiig")
+texture_region_size = Vector2i(172, 288)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 44)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 2
+0:0/0/terrains_peering_bit/top_left_side = 2
+0:0/0/terrains_peering_bit/top_right_side = 2
+0:0/0/custom_data_0 = "chain_nw"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_s06sl"]
+resource_name = "chain_nes"
+texture = ExtResource("94_f8mrj")
+texture_region_size = Vector2i(172, 288)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 44)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 2
+0:0/0/terrains_peering_bit/bottom_right_side = 2
+0:0/0/terrains_peering_bit/bottom_left_side = 2
+0:0/0/terrains_peering_bit/top_right_side = 2
+0:0/0/custom_data_0 = "chain_nes"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e6rmv"]
+resource_name = "chain_esw"
+texture = ExtResource("95_8587w")
+texture_region_size = Vector2i(170, 279)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 40)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 2
+0:0/0/terrains_peering_bit/bottom_right_side = 2
+0:0/0/terrains_peering_bit/bottom_left_side = 2
+0:0/0/terrains_peering_bit/top_left_side = 2
+0:0/0/custom_data_0 = "chain_esw"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vgi2p"]
+resource_name = "chain_nsw"
+texture = ExtResource("96_dibh6")
+texture_region_size = Vector2i(172, 288)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 44)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 2
+0:0/0/terrains_peering_bit/bottom_left_side = 2
+0:0/0/terrains_peering_bit/top_left_side = 2
+0:0/0/terrains_peering_bit/top_right_side = 2
+0:0/0/custom_data_0 = "chain_nsw"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ntv36"]
+resource_name = "chain_new"
+texture = ExtResource("97_wu6kl")
+texture_region_size = Vector2i(172, 288)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 44)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 2
+0:0/0/terrains_peering_bit/bottom_right_side = 2
+0:0/0/terrains_peering_bit/top_left_side = 2
+0:0/0/terrains_peering_bit/top_right_side = 2
+0:0/0/custom_data_0 = "chain_new"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_he1lc"]
+resource_name = "chain_nesw"
+texture = ExtResource("98_e37l1")
+texture_region_size = Vector2i(172, 288)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 44)
+0:0/0/terrain_set = 1
+0:0/0/terrain = 2
+0:0/0/terrains_peering_bit/bottom_right_side = 2
+0:0/0/terrains_peering_bit/bottom_left_side = 2
+0:0/0/terrains_peering_bit/top_left_side = 2
+0:0/0/terrains_peering_bit/top_right_side = 2
+0:0/0/custom_data_0 = "chain_nesw"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sbdbh"]
+resource_name = "plank_gate_x"
+texture = ExtResource("99_35e33")
+texture_region_size = Vector2i(262, 278)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 39)
+0:0/0/custom_data_0 = "plank_gate_x"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2y33r"]
+resource_name = "plank_gate_y"
+texture = ExtResource("100_vp3h4")
+texture_region_size = Vector2i(262, 278)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 39)
+0:0/0/custom_data_0 = "plank_gate_y"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fbb4s"]
+resource_name = "chain_gate_x"
+texture = ExtResource("101_cusos")
+texture_region_size = Vector2i(178, 282)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 41)
+0:0/0/custom_data_0 = "chain_gate_x"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_v10pw"]
+resource_name = "at_grass_dirt_esw"
+texture = ExtResource("102_mmgik")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 3
+0:0/0/terrains_peering_bit/right_corner = 3
+0:0/0/terrains_peering_bit/bottom_corner = 3
+0:0/0/terrains_peering_bit/left_corner = 3
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_dirt_esw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 3
+0:0/1/terrains_peering_bit/bottom_corner = 3
+0:0/1/terrains_peering_bit/left_corner = 3
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_dirt_esw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jahau"]
+resource_name = "chain_gate_y"
+texture = ExtResource("103_ivino")
+texture_region_size = Vector2i(178, 282)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 41)
+0:0/0/custom_data_0 = "chain_gate_y"
+0:0/0/custom_data_1 = "barricades"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dyk5t"]
+resource_name = "grass"
+texture = ExtResource("104_qaenq")
+texture_region_size = Vector2i(256, 128)
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 2
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "grass"
+0:0/0/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_t8li7"]
+resource_name = "at_grass_rubble_n"
+texture = ExtResource("105_ub60d")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 4
+0:0/0/custom_data_0 = "at_grass_rubble_n"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 4
+0:0/1/custom_data_0 = "at_grass_rubble_n"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uy52i"]
+resource_name = "at_grass_rubble_e"
+texture = ExtResource("106_bcsie")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 4
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_rubble_e"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 4
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_rubble_e"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e500u"]
+resource_name = "at_grass_rubble_ne"
+texture = ExtResource("107_lmxsf")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 4
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 4
+0:0/0/custom_data_0 = "at_grass_rubble_ne"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 4
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 4
+0:0/1/custom_data_0 = "at_grass_rubble_ne"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ulybo"]
+resource_name = "at_grass_rubble_s"
+texture = ExtResource("108_88eis")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 4
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_rubble_s"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 4
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_rubble_s"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6wdv5"]
+resource_name = "at_grass_rubble_ns"
+texture = ExtResource("109_xsvsh")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 4
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 4
+0:0/0/custom_data_0 = "at_grass_rubble_ns"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 4
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 4
+0:0/1/custom_data_0 = "at_grass_rubble_ns"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uncjd"]
+resource_name = "at_grass_rubble_es"
+texture = ExtResource("110_au83g")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 4
+0:0/0/terrains_peering_bit/bottom_corner = 4
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_rubble_es"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 4
+0:0/1/terrains_peering_bit/bottom_corner = 4
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_rubble_es"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xj6fk"]
+resource_name = "at_grass_rubble_nes"
+texture = ExtResource("111_behs6")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 4
+0:0/0/terrains_peering_bit/bottom_corner = 4
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 4
+0:0/0/custom_data_0 = "at_grass_rubble_nes"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 4
+0:0/1/terrains_peering_bit/bottom_corner = 4
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 4
+0:0/1/custom_data_0 = "at_grass_rubble_nes"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7ij41"]
+resource_name = "at_grass_rubble_w"
+texture = ExtResource("112_dlmb0")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 4
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_rubble_w"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 4
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_rubble_w"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jaymj"]
+resource_name = "at_grass_rubble_nw"
+texture = ExtResource("113_qq5pi")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 4
+0:0/0/terrains_peering_bit/top_corner = 4
+0:0/0/custom_data_0 = "at_grass_rubble_nw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 4
+0:0/1/terrains_peering_bit/top_corner = 4
+0:0/1/custom_data_0 = "at_grass_rubble_nw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fqfnf"]
+resource_name = "at_grass_rubble_ew"
+texture = ExtResource("114_ukftx")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 4
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 4
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_rubble_ew"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 4
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 4
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_rubble_ew"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ksmc1"]
+resource_name = "dirt"
+texture = ExtResource("115_pg0ky")
+texture_region_size = Vector2i(256, 128)
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 3
+0:0/0/terrains_peering_bit/right_corner = 3
+0:0/0/terrains_peering_bit/bottom_corner = 3
+0:0/0/terrains_peering_bit/left_corner = 3
+0:0/0/terrains_peering_bit/top_corner = 3
+0:0/0/custom_data_0 = "dirt"
+0:0/0/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m6rvm"]
+resource_name = "at_grass_rubble_new"
+texture = ExtResource("116_yxbko")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 4
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 4
+0:0/0/terrains_peering_bit/top_corner = 4
+0:0/0/custom_data_0 = "at_grass_rubble_new"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 4
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 4
+0:0/1/terrains_peering_bit/top_corner = 4
+0:0/1/custom_data_0 = "at_grass_rubble_new"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_u4ims"]
+resource_name = "at_grass_rubble_sw"
+texture = ExtResource("117_0d1ur")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 4
+0:0/0/terrains_peering_bit/left_corner = 4
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_rubble_sw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 4
+0:0/1/terrains_peering_bit/left_corner = 4
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_rubble_sw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vgg4t"]
+resource_name = "at_grass_rubble_nsw"
+texture = ExtResource("118_t7pw7")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 4
+0:0/0/terrains_peering_bit/left_corner = 4
+0:0/0/terrains_peering_bit/top_corner = 4
+0:0/0/custom_data_0 = "at_grass_rubble_nsw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 4
+0:0/1/terrains_peering_bit/left_corner = 4
+0:0/1/terrains_peering_bit/top_corner = 4
+0:0/1/custom_data_0 = "at_grass_rubble_nsw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4ewgo"]
+resource_name = "at_grass_rubble_esw"
+texture = ExtResource("119_8mikm")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 4
+0:0/0/terrains_peering_bit/bottom_corner = 4
+0:0/0/terrains_peering_bit/left_corner = 4
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_rubble_esw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 4
+0:0/1/terrains_peering_bit/bottom_corner = 4
+0:0/1/terrains_peering_bit/left_corner = 4
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_rubble_esw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_iucax"]
+resource_name = "at_grass_sidewalk_n"
+texture = ExtResource("120_xqsuv")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 1
+0:0/0/custom_data_0 = "at_grass_sidewalk_n"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 1
+0:0/1/custom_data_0 = "at_grass_sidewalk_n"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_58r3s"]
+resource_name = "at_grass_sidewalk_e"
+texture = ExtResource("121_c4f46")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/right_corner = 1
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_sidewalk_e"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 1
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_sidewalk_e"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e46jh"]
+resource_name = "at_grass_sidewalk_ne"
+texture = ExtResource("122_qpon5")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/right_corner = 1
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 1
+0:0/0/custom_data_0 = "at_grass_sidewalk_ne"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 1
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 1
+0:0/1/custom_data_0 = "at_grass_sidewalk_ne"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_udywx"]
+resource_name = "at_grass_sidewalk_s"
+texture = ExtResource("123_4lmvo")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 1
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_sidewalk_s"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 1
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_sidewalk_s"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1pxhk"]
+resource_name = "at_grass_sidewalk_ns"
+texture = ExtResource("124_j26ff")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 1
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 1
+0:0/0/custom_data_0 = "at_grass_sidewalk_ns"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 1
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 1
+0:0/1/custom_data_0 = "at_grass_sidewalk_ns"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_3dmr5"]
+resource_name = "at_grass_sidewalk_es"
+texture = ExtResource("125_ymxia")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/right_corner = 1
+0:0/0/terrains_peering_bit/bottom_corner = 1
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_sidewalk_es"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 1
+0:0/1/terrains_peering_bit/bottom_corner = 1
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_sidewalk_es"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ur8o1"]
+resource_name = "ground_rubble"
+texture = ExtResource("126_6mxf2")
+texture_region_size = Vector2i(256, 128)
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 4
+0:0/0/terrains_peering_bit/bottom_corner = 4
+0:0/0/terrains_peering_bit/left_corner = 4
+0:0/0/terrains_peering_bit/top_corner = 4
+0:0/0/custom_data_0 = "ground_rubble"
+0:0/0/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_l4rhx"]
+resource_name = "at_grass_sidewalk_nes"
+texture = ExtResource("127_67s28")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/right_corner = 1
+0:0/0/terrains_peering_bit/bottom_corner = 1
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 1
+0:0/0/custom_data_0 = "at_grass_sidewalk_nes"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 1
+0:0/1/terrains_peering_bit/bottom_corner = 1
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 1
+0:0/1/custom_data_0 = "at_grass_sidewalk_nes"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ovy0l"]
+resource_name = "at_grass_sidewalk_w"
+texture = ExtResource("128_3wpsx")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 1
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_sidewalk_w"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 1
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_sidewalk_w"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xwhjy"]
+resource_name = "at_grass_sidewalk_nw"
+texture = ExtResource("129_p0pcq")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 1
+0:0/0/terrains_peering_bit/top_corner = 1
+0:0/0/custom_data_0 = "at_grass_sidewalk_nw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 1
+0:0/1/terrains_peering_bit/top_corner = 1
+0:0/1/custom_data_0 = "at_grass_sidewalk_nw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_u6tmi"]
+resource_name = "at_grass_sidewalk_ew"
+texture = ExtResource("130_xmvxo")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/right_corner = 1
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 1
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_sidewalk_ew"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 1
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 1
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_sidewalk_ew"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_pgksf"]
+resource_name = "at_grass_sidewalk_new"
+texture = ExtResource("131_tlp32")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/right_corner = 1
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 1
+0:0/0/terrains_peering_bit/top_corner = 1
+0:0/0/custom_data_0 = "at_grass_sidewalk_new"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 1
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 1
+0:0/1/terrains_peering_bit/top_corner = 1
+0:0/1/custom_data_0 = "at_grass_sidewalk_new"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_74j05"]
+resource_name = "at_grass_sidewalk_sw"
+texture = ExtResource("132_2rrjk")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 1
+0:0/0/terrains_peering_bit/left_corner = 1
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_sidewalk_sw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 1
+0:0/1/terrains_peering_bit/left_corner = 1
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_sidewalk_sw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tbfdr"]
+resource_name = "at_grass_sidewalk_nsw"
+texture = ExtResource("133_ia14o")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 1
+0:0/0/terrains_peering_bit/left_corner = 1
+0:0/0/terrains_peering_bit/top_corner = 1
+0:0/0/custom_data_0 = "at_grass_sidewalk_nsw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 1
+0:0/1/terrains_peering_bit/left_corner = 1
+0:0/1/terrains_peering_bit/top_corner = 1
+0:0/1/custom_data_0 = "at_grass_sidewalk_nsw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_l00s4"]
+resource_name = "at_grass_sidewalk_esw"
+texture = ExtResource("134_yxjat")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 1
+0:0/0/terrains_peering_bit/right_corner = 1
+0:0/0/terrains_peering_bit/bottom_corner = 1
+0:0/0/terrains_peering_bit/left_corner = 1
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_sidewalk_esw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 1
+0:0/1/terrains_peering_bit/bottom_corner = 1
+0:0/1/terrains_peering_bit/left_corner = 1
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_sidewalk_esw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xn344"]
+resource_name = "at_sidewalk_asphalt_n"
+texture = ExtResource("135_8h2gw")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 1
+0:0/0/terrains_peering_bit/bottom_corner = 1
+0:0/0/terrains_peering_bit/left_corner = 1
+0:0/0/terrains_peering_bit/top_corner = 0
+0:0/0/custom_data_0 = "at_sidewalk_asphalt_n"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 1
+0:0/1/terrains_peering_bit/right_corner = 1
+0:0/1/terrains_peering_bit/bottom_corner = 1
+0:0/1/terrains_peering_bit/left_corner = 1
+0:0/1/terrains_peering_bit/top_corner = 0
+0:0/1/custom_data_0 = "at_sidewalk_asphalt_n"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_fh4w2"]
+resource_name = "at_sidewalk_asphalt_e"
+texture = ExtResource("136_p8x5k")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 0
+0:0/0/terrains_peering_bit/bottom_corner = 1
+0:0/0/terrains_peering_bit/left_corner = 1
+0:0/0/terrains_peering_bit/top_corner = 1
+0:0/0/custom_data_0 = "at_sidewalk_asphalt_e"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 1
+0:0/1/terrains_peering_bit/right_corner = 0
+0:0/1/terrains_peering_bit/bottom_corner = 1
+0:0/1/terrains_peering_bit/left_corner = 1
+0:0/1/terrains_peering_bit/top_corner = 1
+0:0/1/custom_data_0 = "at_sidewalk_asphalt_e"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ug3pj"]
+resource_name = "lot"
+texture = ExtResource("137_afwg4")
+texture_region_size = Vector2i(256, 128)
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 5
+0:0/0/terrains_peering_bit/right_corner = 5
+0:0/0/terrains_peering_bit/bottom_corner = 5
+0:0/0/terrains_peering_bit/left_corner = 5
+0:0/0/terrains_peering_bit/top_corner = 5
+0:0/0/custom_data_0 = "lot"
+0:0/0/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_al7bm"]
+resource_name = "at_sidewalk_asphalt_ne"
+texture = ExtResource("138_wpkf3")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 0
+0:0/0/terrains_peering_bit/bottom_corner = 1
+0:0/0/terrains_peering_bit/left_corner = 1
+0:0/0/terrains_peering_bit/top_corner = 0
+0:0/0/custom_data_0 = "at_sidewalk_asphalt_ne"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 1
+0:0/1/terrains_peering_bit/right_corner = 0
+0:0/1/terrains_peering_bit/bottom_corner = 1
+0:0/1/terrains_peering_bit/left_corner = 1
+0:0/1/terrains_peering_bit/top_corner = 0
+0:0/1/custom_data_0 = "at_sidewalk_asphalt_ne"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5gv0k"]
+resource_name = "at_sidewalk_asphalt_s"
+texture = ExtResource("139_7vhem")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 1
+0:0/0/terrains_peering_bit/bottom_corner = 0
+0:0/0/terrains_peering_bit/left_corner = 1
+0:0/0/terrains_peering_bit/top_corner = 1
+0:0/0/custom_data_0 = "at_sidewalk_asphalt_s"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 1
+0:0/1/terrains_peering_bit/right_corner = 1
+0:0/1/terrains_peering_bit/bottom_corner = 0
+0:0/1/terrains_peering_bit/left_corner = 1
+0:0/1/terrains_peering_bit/top_corner = 1
+0:0/1/custom_data_0 = "at_sidewalk_asphalt_s"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xggs7"]
+resource_name = "at_sidewalk_asphalt_ns"
+texture = ExtResource("140_u5msc")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 1
+0:0/0/terrains_peering_bit/bottom_corner = 0
+0:0/0/terrains_peering_bit/left_corner = 1
+0:0/0/terrains_peering_bit/top_corner = 0
+0:0/0/custom_data_0 = "at_sidewalk_asphalt_ns"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 1
+0:0/1/terrains_peering_bit/right_corner = 1
+0:0/1/terrains_peering_bit/bottom_corner = 0
+0:0/1/terrains_peering_bit/left_corner = 1
+0:0/1/terrains_peering_bit/top_corner = 0
+0:0/1/custom_data_0 = "at_sidewalk_asphalt_ns"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_otur5"]
+resource_name = "at_sidewalk_asphalt_es"
+texture = ExtResource("141_ycpba")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 0
+0:0/0/terrains_peering_bit/bottom_corner = 0
+0:0/0/terrains_peering_bit/left_corner = 1
+0:0/0/terrains_peering_bit/top_corner = 1
+0:0/0/custom_data_0 = "at_sidewalk_asphalt_es"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 1
+0:0/1/terrains_peering_bit/right_corner = 0
+0:0/1/terrains_peering_bit/bottom_corner = 0
+0:0/1/terrains_peering_bit/left_corner = 1
+0:0/1/terrains_peering_bit/top_corner = 1
+0:0/1/custom_data_0 = "at_sidewalk_asphalt_es"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m4bow"]
+resource_name = "at_sidewalk_asphalt_nes"
+texture = ExtResource("142_i44yu")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 0
+0:0/0/terrains_peering_bit/bottom_corner = 0
+0:0/0/terrains_peering_bit/left_corner = 1
+0:0/0/terrains_peering_bit/top_corner = 0
+0:0/0/custom_data_0 = "at_sidewalk_asphalt_nes"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 1
+0:0/1/terrains_peering_bit/right_corner = 0
+0:0/1/terrains_peering_bit/bottom_corner = 0
+0:0/1/terrains_peering_bit/left_corner = 1
+0:0/1/terrains_peering_bit/top_corner = 0
+0:0/1/custom_data_0 = "at_sidewalk_asphalt_nes"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_w0nvm"]
+resource_name = "at_sidewalk_asphalt_w"
+texture = ExtResource("143_p02o1")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 1
+0:0/0/terrains_peering_bit/bottom_corner = 1
+0:0/0/terrains_peering_bit/left_corner = 0
+0:0/0/terrains_peering_bit/top_corner = 1
+0:0/0/custom_data_0 = "at_sidewalk_asphalt_w"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 1
+0:0/1/terrains_peering_bit/right_corner = 1
+0:0/1/terrains_peering_bit/bottom_corner = 1
+0:0/1/terrains_peering_bit/left_corner = 0
+0:0/1/terrains_peering_bit/top_corner = 1
+0:0/1/custom_data_0 = "at_sidewalk_asphalt_w"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m1fhs"]
+resource_name = "at_sidewalk_asphalt_nw"
+texture = ExtResource("144_mpsjq")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 1
+0:0/0/terrains_peering_bit/bottom_corner = 1
+0:0/0/terrains_peering_bit/left_corner = 0
+0:0/0/terrains_peering_bit/top_corner = 0
+0:0/0/custom_data_0 = "at_sidewalk_asphalt_nw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 1
+0:0/1/terrains_peering_bit/right_corner = 1
+0:0/1/terrains_peering_bit/bottom_corner = 1
+0:0/1/terrains_peering_bit/left_corner = 0
+0:0/1/terrains_peering_bit/top_corner = 0
+0:0/1/custom_data_0 = "at_sidewalk_asphalt_nw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2vmbh"]
+resource_name = "at_sidewalk_asphalt_ew"
+texture = ExtResource("145_2iyx2")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 0
+0:0/0/terrains_peering_bit/bottom_corner = 1
+0:0/0/terrains_peering_bit/left_corner = 0
+0:0/0/terrains_peering_bit/top_corner = 1
+0:0/0/custom_data_0 = "at_sidewalk_asphalt_ew"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 1
+0:0/1/terrains_peering_bit/right_corner = 0
+0:0/1/terrains_peering_bit/bottom_corner = 1
+0:0/1/terrains_peering_bit/left_corner = 0
+0:0/1/terrains_peering_bit/top_corner = 1
+0:0/1/custom_data_0 = "at_sidewalk_asphalt_ew"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1vtlj"]
+resource_name = "at_sidewalk_asphalt_new"
+texture = ExtResource("146_mgfl1")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 0
+0:0/0/terrains_peering_bit/bottom_corner = 1
+0:0/0/terrains_peering_bit/left_corner = 0
+0:0/0/terrains_peering_bit/top_corner = 0
+0:0/0/custom_data_0 = "at_sidewalk_asphalt_new"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 1
+0:0/1/terrains_peering_bit/right_corner = 0
+0:0/1/terrains_peering_bit/bottom_corner = 1
+0:0/1/terrains_peering_bit/left_corner = 0
+0:0/1/terrains_peering_bit/top_corner = 0
+0:0/1/custom_data_0 = "at_sidewalk_asphalt_new"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_75h24"]
+resource_name = "at_sidewalk_asphalt_sw"
+texture = ExtResource("147_k70qw")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 1
+0:0/0/terrains_peering_bit/bottom_corner = 0
+0:0/0/terrains_peering_bit/left_corner = 0
+0:0/0/terrains_peering_bit/top_corner = 1
+0:0/0/custom_data_0 = "at_sidewalk_asphalt_sw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 1
+0:0/1/terrains_peering_bit/right_corner = 1
+0:0/1/terrains_peering_bit/bottom_corner = 0
+0:0/1/terrains_peering_bit/left_corner = 0
+0:0/1/terrains_peering_bit/top_corner = 1
+0:0/1/custom_data_0 = "at_sidewalk_asphalt_sw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mhjp2"]
+resource_name = "at_grass_dirt_n"
+texture = ExtResource("148_0rimu")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 3
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 3
+0:0/0/custom_data_0 = "at_grass_dirt_n"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 3
+0:0/1/custom_data_0 = "at_grass_dirt_n"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_exjfo"]
+resource_name = "at_sidewalk_asphalt_nsw"
+texture = ExtResource("149_dudvf")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 1
+0:0/0/terrains_peering_bit/bottom_corner = 0
+0:0/0/terrains_peering_bit/left_corner = 0
+0:0/0/terrains_peering_bit/top_corner = 0
+0:0/0/custom_data_0 = "at_sidewalk_asphalt_nsw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 1
+0:0/1/terrains_peering_bit/right_corner = 1
+0:0/1/terrains_peering_bit/bottom_corner = 0
+0:0/1/terrains_peering_bit/left_corner = 0
+0:0/1/terrains_peering_bit/top_corner = 0
+0:0/1/custom_data_0 = "at_sidewalk_asphalt_nsw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jd7ad"]
+resource_name = "at_sidewalk_asphalt_esw"
+texture = ExtResource("150_e0pes")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 0
+0:0/0/terrains_peering_bit/bottom_corner = 0
+0:0/0/terrains_peering_bit/left_corner = 0
+0:0/0/terrains_peering_bit/top_corner = 1
+0:0/0/custom_data_0 = "at_sidewalk_asphalt_esw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 1
+0:0/1/terrains_peering_bit/right_corner = 0
+0:0/1/terrains_peering_bit/bottom_corner = 0
+0:0/1/terrains_peering_bit/left_corner = 0
+0:0/1/terrains_peering_bit/top_corner = 1
+0:0/1/custom_data_0 = "at_sidewalk_asphalt_esw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_h8w0i"]
+resource_name = "at_grass_asphalt_n"
+texture = ExtResource("151_ipxa5")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 0
+0:0/0/custom_data_0 = "at_grass_asphalt_n"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 0
+0:0/1/custom_data_0 = "at_grass_asphalt_n"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_uiuwh"]
+resource_name = "at_grass_asphalt_e"
+texture = ExtResource("152_eiwg4")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 0
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_asphalt_e"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 0
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_asphalt_e"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0fyn2"]
+resource_name = "at_grass_asphalt_ne"
+texture = ExtResource("153_fsotp")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 0
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 0
+0:0/0/custom_data_0 = "at_grass_asphalt_ne"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 0
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 0
+0:0/1/custom_data_0 = "at_grass_asphalt_ne"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_v8fm3"]
+resource_name = "at_grass_asphalt_s"
+texture = ExtResource("154_3hv8v")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 0
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_asphalt_s"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 0
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_asphalt_s"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4ek02"]
+resource_name = "at_grass_asphalt_ns"
+texture = ExtResource("155_32y6f")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 0
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 0
+0:0/0/custom_data_0 = "at_grass_asphalt_ns"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 0
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 0
+0:0/1/custom_data_0 = "at_grass_asphalt_ns"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_m67yj"]
+resource_name = "at_grass_asphalt_es"
+texture = ExtResource("156_n4ksn")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 0
+0:0/0/terrains_peering_bit/bottom_corner = 0
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_asphalt_es"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 0
+0:0/1/terrains_peering_bit/bottom_corner = 0
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_asphalt_es"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xyaul"]
+resource_name = "at_grass_asphalt_nes"
+texture = ExtResource("157_b4eds")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 0
+0:0/0/terrains_peering_bit/bottom_corner = 0
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 0
+0:0/0/custom_data_0 = "at_grass_asphalt_nes"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 0
+0:0/1/terrains_peering_bit/bottom_corner = 0
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 0
+0:0/1/custom_data_0 = "at_grass_asphalt_nes"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_70dx2"]
+resource_name = "at_grass_asphalt_w"
+texture = ExtResource("158_11rdj")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 0
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_asphalt_w"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 0
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_asphalt_w"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ofia5"]
+resource_name = "at_grass_dirt_e"
+texture = ExtResource("159_almc0")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 3
+0:0/0/terrains_peering_bit/right_corner = 3
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_dirt_e"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 3
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_dirt_e"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_amm11"]
+resource_name = "at_grass_asphalt_nw"
+texture = ExtResource("160_cw2b1")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 0
+0:0/0/terrains_peering_bit/top_corner = 0
+0:0/0/custom_data_0 = "at_grass_asphalt_nw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 0
+0:0/1/terrains_peering_bit/top_corner = 0
+0:0/1/custom_data_0 = "at_grass_asphalt_nw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_g4clj"]
+resource_name = "at_grass_asphalt_ew"
+texture = ExtResource("161_sp4mp")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 0
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 0
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_asphalt_ew"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 0
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 0
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_asphalt_ew"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_47ujs"]
+resource_name = "at_grass_asphalt_new"
+texture = ExtResource("162_t4cvt")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 0
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 0
+0:0/0/terrains_peering_bit/top_corner = 0
+0:0/0/custom_data_0 = "at_grass_asphalt_new"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 0
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 0
+0:0/1/terrains_peering_bit/top_corner = 0
+0:0/1/custom_data_0 = "at_grass_asphalt_new"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_aan8t"]
+resource_name = "at_grass_asphalt_sw"
+texture = ExtResource("163_sgn3t")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 0
+0:0/0/terrains_peering_bit/left_corner = 0
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_asphalt_sw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 0
+0:0/1/terrains_peering_bit/left_corner = 0
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_asphalt_sw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rprif"]
+resource_name = "at_grass_asphalt_nsw"
+texture = ExtResource("164_2cvjg")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 0
+0:0/0/terrains_peering_bit/left_corner = 0
+0:0/0/terrains_peering_bit/top_corner = 0
+0:0/0/custom_data_0 = "at_grass_asphalt_nsw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 0
+0:0/1/terrains_peering_bit/left_corner = 0
+0:0/1/terrains_peering_bit/top_corner = 0
+0:0/1/custom_data_0 = "at_grass_asphalt_nsw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yjsqy"]
+resource_name = "at_grass_asphalt_esw"
+texture = ExtResource("165_nt41b")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/terrains_peering_bit/right_corner = 0
+0:0/0/terrains_peering_bit/bottom_corner = 0
+0:0/0/terrains_peering_bit/left_corner = 0
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_asphalt_esw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 0
+0:0/1/terrains_peering_bit/bottom_corner = 0
+0:0/1/terrains_peering_bit/left_corner = 0
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_asphalt_esw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5uxxr"]
+resource_name = "at_dirt_rubble_n"
+texture = ExtResource("166_4yk10")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 3
+0:0/0/terrains_peering_bit/bottom_corner = 3
+0:0/0/terrains_peering_bit/left_corner = 3
+0:0/0/terrains_peering_bit/top_corner = 4
+0:0/0/custom_data_0 = "at_dirt_rubble_n"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 3
+0:0/1/terrains_peering_bit/right_corner = 3
+0:0/1/terrains_peering_bit/bottom_corner = 3
+0:0/1/terrains_peering_bit/left_corner = 3
+0:0/1/terrains_peering_bit/top_corner = 4
+0:0/1/custom_data_0 = "at_dirt_rubble_n"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_rt8or"]
+resource_name = "at_dirt_rubble_e"
+texture = ExtResource("167_43pfy")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 4
+0:0/0/terrains_peering_bit/bottom_corner = 3
+0:0/0/terrains_peering_bit/left_corner = 3
+0:0/0/terrains_peering_bit/top_corner = 3
+0:0/0/custom_data_0 = "at_dirt_rubble_e"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 3
+0:0/1/terrains_peering_bit/right_corner = 4
+0:0/1/terrains_peering_bit/bottom_corner = 3
+0:0/1/terrains_peering_bit/left_corner = 3
+0:0/1/terrains_peering_bit/top_corner = 3
+0:0/1/custom_data_0 = "at_dirt_rubble_e"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8cmmd"]
+resource_name = "at_dirt_rubble_ne"
+texture = ExtResource("168_klq88")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 4
+0:0/0/terrains_peering_bit/bottom_corner = 3
+0:0/0/terrains_peering_bit/left_corner = 3
+0:0/0/terrains_peering_bit/top_corner = 4
+0:0/0/custom_data_0 = "at_dirt_rubble_ne"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 3
+0:0/1/terrains_peering_bit/right_corner = 4
+0:0/1/terrains_peering_bit/bottom_corner = 3
+0:0/1/terrains_peering_bit/left_corner = 3
+0:0/1/terrains_peering_bit/top_corner = 4
+0:0/1/custom_data_0 = "at_dirt_rubble_ne"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ayfam"]
+resource_name = "at_dirt_rubble_s"
+texture = ExtResource("169_saym6")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 3
+0:0/0/terrains_peering_bit/bottom_corner = 4
+0:0/0/terrains_peering_bit/left_corner = 3
+0:0/0/terrains_peering_bit/top_corner = 3
+0:0/0/custom_data_0 = "at_dirt_rubble_s"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 3
+0:0/1/terrains_peering_bit/right_corner = 3
+0:0/1/terrains_peering_bit/bottom_corner = 4
+0:0/1/terrains_peering_bit/left_corner = 3
+0:0/1/terrains_peering_bit/top_corner = 3
+0:0/1/custom_data_0 = "at_dirt_rubble_s"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tdbn7"]
+resource_name = "at_grass_dirt_ne"
+texture = ExtResource("170_6cct0")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 3
+0:0/0/terrains_peering_bit/right_corner = 3
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 3
+0:0/0/custom_data_0 = "at_grass_dirt_ne"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 3
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 3
+0:0/1/custom_data_0 = "at_grass_dirt_ne"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_n4yda"]
+resource_name = "at_dirt_rubble_ns"
+texture = ExtResource("171_43wj3")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 3
+0:0/0/terrains_peering_bit/bottom_corner = 4
+0:0/0/terrains_peering_bit/left_corner = 3
+0:0/0/terrains_peering_bit/top_corner = 4
+0:0/0/custom_data_0 = "at_dirt_rubble_ns"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 3
+0:0/1/terrains_peering_bit/right_corner = 3
+0:0/1/terrains_peering_bit/bottom_corner = 4
+0:0/1/terrains_peering_bit/left_corner = 3
+0:0/1/terrains_peering_bit/top_corner = 4
+0:0/1/custom_data_0 = "at_dirt_rubble_ns"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cl1ry"]
+resource_name = "at_dirt_rubble_es"
+texture = ExtResource("172_hwgdo")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 4
+0:0/0/terrains_peering_bit/bottom_corner = 4
+0:0/0/terrains_peering_bit/left_corner = 3
+0:0/0/terrains_peering_bit/top_corner = 3
+0:0/0/custom_data_0 = "at_dirt_rubble_es"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 3
+0:0/1/terrains_peering_bit/right_corner = 4
+0:0/1/terrains_peering_bit/bottom_corner = 4
+0:0/1/terrains_peering_bit/left_corner = 3
+0:0/1/terrains_peering_bit/top_corner = 3
+0:0/1/custom_data_0 = "at_dirt_rubble_es"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dm0k2"]
+resource_name = "at_dirt_rubble_nes"
+texture = ExtResource("173_u10oy")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 4
+0:0/0/terrains_peering_bit/bottom_corner = 4
+0:0/0/terrains_peering_bit/left_corner = 3
+0:0/0/terrains_peering_bit/top_corner = 4
+0:0/0/custom_data_0 = "at_dirt_rubble_nes"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 3
+0:0/1/terrains_peering_bit/right_corner = 4
+0:0/1/terrains_peering_bit/bottom_corner = 4
+0:0/1/terrains_peering_bit/left_corner = 3
+0:0/1/terrains_peering_bit/top_corner = 4
+0:0/1/custom_data_0 = "at_dirt_rubble_nes"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ymp14"]
+resource_name = "at_dirt_rubble_w"
+texture = ExtResource("174_5fo07")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 3
+0:0/0/terrains_peering_bit/bottom_corner = 3
+0:0/0/terrains_peering_bit/left_corner = 4
+0:0/0/terrains_peering_bit/top_corner = 3
+0:0/0/custom_data_0 = "at_dirt_rubble_w"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 3
+0:0/1/terrains_peering_bit/right_corner = 3
+0:0/1/terrains_peering_bit/bottom_corner = 3
+0:0/1/terrains_peering_bit/left_corner = 4
+0:0/1/terrains_peering_bit/top_corner = 3
+0:0/1/custom_data_0 = "at_dirt_rubble_w"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_n2you"]
+resource_name = "at_dirt_rubble_nw"
+texture = ExtResource("175_2a0uf")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 3
+0:0/0/terrains_peering_bit/bottom_corner = 3
+0:0/0/terrains_peering_bit/left_corner = 4
+0:0/0/terrains_peering_bit/top_corner = 4
+0:0/0/custom_data_0 = "at_dirt_rubble_nw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 3
+0:0/1/terrains_peering_bit/right_corner = 3
+0:0/1/terrains_peering_bit/bottom_corner = 3
+0:0/1/terrains_peering_bit/left_corner = 4
+0:0/1/terrains_peering_bit/top_corner = 4
+0:0/1/custom_data_0 = "at_dirt_rubble_nw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_tsanp"]
+resource_name = "at_dirt_rubble_ew"
+texture = ExtResource("176_2nyqx")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 4
+0:0/0/terrains_peering_bit/bottom_corner = 3
+0:0/0/terrains_peering_bit/left_corner = 4
+0:0/0/terrains_peering_bit/top_corner = 3
+0:0/0/custom_data_0 = "at_dirt_rubble_ew"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 3
+0:0/1/terrains_peering_bit/right_corner = 4
+0:0/1/terrains_peering_bit/bottom_corner = 3
+0:0/1/terrains_peering_bit/left_corner = 4
+0:0/1/terrains_peering_bit/top_corner = 3
+0:0/1/custom_data_0 = "at_dirt_rubble_ew"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ixyi5"]
+resource_name = "at_dirt_rubble_new"
+texture = ExtResource("177_oa7ia")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 4
+0:0/0/terrains_peering_bit/bottom_corner = 3
+0:0/0/terrains_peering_bit/left_corner = 4
+0:0/0/terrains_peering_bit/top_corner = 4
+0:0/0/custom_data_0 = "at_dirt_rubble_new"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 3
+0:0/1/terrains_peering_bit/right_corner = 4
+0:0/1/terrains_peering_bit/bottom_corner = 3
+0:0/1/terrains_peering_bit/left_corner = 4
+0:0/1/terrains_peering_bit/top_corner = 4
+0:0/1/custom_data_0 = "at_dirt_rubble_new"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_w2pdb"]
+resource_name = "at_dirt_rubble_sw"
+texture = ExtResource("178_iu0ge")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 3
+0:0/0/terrains_peering_bit/bottom_corner = 4
+0:0/0/terrains_peering_bit/left_corner = 4
+0:0/0/terrains_peering_bit/top_corner = 3
+0:0/0/custom_data_0 = "at_dirt_rubble_sw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 3
+0:0/1/terrains_peering_bit/right_corner = 3
+0:0/1/terrains_peering_bit/bottom_corner = 4
+0:0/1/terrains_peering_bit/left_corner = 4
+0:0/1/terrains_peering_bit/top_corner = 3
+0:0/1/custom_data_0 = "at_dirt_rubble_sw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_nqkni"]
+resource_name = "at_dirt_rubble_nsw"
+texture = ExtResource("179_u8dwr")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 3
+0:0/0/terrains_peering_bit/bottom_corner = 4
+0:0/0/terrains_peering_bit/left_corner = 4
+0:0/0/terrains_peering_bit/top_corner = 4
+0:0/0/custom_data_0 = "at_dirt_rubble_nsw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 3
+0:0/1/terrains_peering_bit/right_corner = 3
+0:0/1/terrains_peering_bit/bottom_corner = 4
+0:0/1/terrains_peering_bit/left_corner = 4
+0:0/1/terrains_peering_bit/top_corner = 4
+0:0/1/custom_data_0 = "at_dirt_rubble_nsw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bc2us"]
+resource_name = "at_dirt_rubble_esw"
+texture = ExtResource("180_x0wxb")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 4
+0:0/0/terrains_peering_bit/right_corner = 4
+0:0/0/terrains_peering_bit/bottom_corner = 4
+0:0/0/terrains_peering_bit/left_corner = 4
+0:0/0/terrains_peering_bit/top_corner = 3
+0:0/0/custom_data_0 = "at_dirt_rubble_esw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 3
+0:0/1/terrains_peering_bit/right_corner = 4
+0:0/1/terrains_peering_bit/bottom_corner = 4
+0:0/1/terrains_peering_bit/left_corner = 4
+0:0/1/terrains_peering_bit/top_corner = 3
+0:0/1/custom_data_0 = "at_dirt_rubble_esw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_22cft"]
+resource_name = "at_grass_dirt_s"
+texture = ExtResource("181_enkna")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 3
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 3
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_dirt_s"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 3
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_dirt_s"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bgnfx"]
+resource_name = "at_grass_lot_n"
+texture = ExtResource("182_as1a4")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 5
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 5
+0:0/0/custom_data_0 = "at_grass_lot_n"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 5
+0:0/1/custom_data_0 = "at_grass_lot_n"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ktk87"]
+resource_name = "at_grass_lot_e"
+texture = ExtResource("183_aqkx4")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 5
+0:0/0/terrains_peering_bit/right_corner = 5
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_lot_e"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 5
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_lot_e"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_iok7a"]
+resource_name = "at_grass_lot_ne"
+texture = ExtResource("184_wm1x5")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 5
+0:0/0/terrains_peering_bit/right_corner = 5
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 5
+0:0/0/custom_data_0 = "at_grass_lot_ne"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 5
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 5
+0:0/1/custom_data_0 = "at_grass_lot_ne"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_xht8a"]
+resource_name = "at_grass_lot_s"
+texture = ExtResource("185_ybqmx")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 5
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 5
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_lot_s"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 5
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_lot_s"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_a5tde"]
+resource_name = "at_grass_lot_ns"
+texture = ExtResource("186_xshgb")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 5
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 5
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 5
+0:0/0/custom_data_0 = "at_grass_lot_ns"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 5
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 5
+0:0/1/custom_data_0 = "at_grass_lot_ns"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_b8xei"]
+resource_name = "at_grass_lot_es"
+texture = ExtResource("187_u4yto")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 5
+0:0/0/terrains_peering_bit/right_corner = 5
+0:0/0/terrains_peering_bit/bottom_corner = 5
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_lot_es"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 5
+0:0/1/terrains_peering_bit/bottom_corner = 5
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_lot_es"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hmmc8"]
+resource_name = "at_grass_lot_nes"
+texture = ExtResource("188_rmaeb")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 5
+0:0/0/terrains_peering_bit/right_corner = 5
+0:0/0/terrains_peering_bit/bottom_corner = 5
+0:0/0/terrains_peering_bit/left_corner = 2
+0:0/0/terrains_peering_bit/top_corner = 5
+0:0/0/custom_data_0 = "at_grass_lot_nes"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 5
+0:0/1/terrains_peering_bit/bottom_corner = 5
+0:0/1/terrains_peering_bit/left_corner = 2
+0:0/1/terrains_peering_bit/top_corner = 5
+0:0/1/custom_data_0 = "at_grass_lot_nes"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lqar3"]
+resource_name = "at_grass_lot_w"
+texture = ExtResource("189_kqhbg")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 5
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 5
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_lot_w"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 5
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_lot_w"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e6d6d"]
+resource_name = "at_grass_lot_nw"
+texture = ExtResource("190_ttseq")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 5
+0:0/0/terrains_peering_bit/right_corner = 2
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 5
+0:0/0/terrains_peering_bit/top_corner = 5
+0:0/0/custom_data_0 = "at_grass_lot_nw"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 2
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 5
+0:0/1/terrains_peering_bit/top_corner = 5
+0:0/1/custom_data_0 = "at_grass_lot_nw"
+0:0/1/custom_data_1 = "tiles"
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_j0ne0"]
+resource_name = "at_grass_lot_ew"
+texture = ExtResource("191_0nlcj")
+texture_region_size = Vector2i(256, 128)
+0:0/next_alternative_id = 2
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 5
+0:0/0/terrains_peering_bit/right_corner = 5
+0:0/0/terrains_peering_bit/bottom_corner = 2
+0:0/0/terrains_peering_bit/left_corner = 5
+0:0/0/terrains_peering_bit/top_corner = 2
+0:0/0/custom_data_0 = "at_grass_lot_ew"
+0:0/0/custom_data_1 = "tiles"
+0:0/1 = 1
+0:0/1/terrain_set = 0
+0:0/1/terrain = 2
+0:0/1/terrains_peering_bit/right_corner = 5
+0:0/1/terrains_peering_bit/bottom_corner = 2
+0:0/1/terrains_peering_bit/left_corner = 5
+0:0/1/terrains_peering_bit/top_corner = 2
+0:0/1/custom_data_0 = "at_grass_lot_ew"
+0:0/1/custom_data_1 = "tiles"
+
+[resource]
+resource_name = "Dead Town FREE 256"
+tile_shape = 1
+tile_layout = 5
+tile_size = Vector2i(256, 128)
+terrain_set_0/mode = 1
+terrain_set_0/terrain_0/name = "asphalt"
+terrain_set_0/terrain_0/color = Color(0.39215687, 0.39215687, 0.38431373, 1)
+terrain_set_0/terrain_1/name = "sidewalk"
+terrain_set_0/terrain_1/color = Color(0.76862746, 0.7529412, 0.7176471, 1)
+terrain_set_0/terrain_2/name = "grass"
+terrain_set_0/terrain_2/color = Color(0.5529412, 0.5411765, 0.30588236, 1)
+terrain_set_0/terrain_3/name = "dirt"
+terrain_set_0/terrain_3/color = Color(0.6156863, 0.53333336, 0.44313726, 1)
+terrain_set_0/terrain_4/name = "rubble"
+terrain_set_0/terrain_4/color = Color(0.5647059, 0.5411765, 0.50980395, 1)
+terrain_set_0/terrain_5/name = "lot"
+terrain_set_0/terrain_5/color = Color(0.6117647, 0.59607846, 0.5372549, 1)
+terrain_set_1/mode = 2
+terrain_set_1/terrain_0/name = "plank wall"
+terrain_set_1/terrain_0/color = Color(0.4392157, 0.34901962, 0.3019608, 1)
+terrain_set_1/terrain_1/name = "sandbags"
+terrain_set_1/terrain_1/color = Color(0.6117647, 0.5137255, 0.4, 1)
+terrain_set_1/terrain_2/name = "chain-link"
+terrain_set_1/terrain_2/color = Color(0.61960787, 0.62352943, 0.61960787, 1)
+custom_data_layer_0/name = "name"
+custom_data_layer_0/type = 4
+custom_data_layer_1/name = "kind"
+custom_data_layer_1/type = 4
+sources/0 = SubResource("TileSetAtlasSource_t46yc")
+sources/1 = SubResource("TileSetAtlasSource_yssgh")
+sources/2 = SubResource("TileSetAtlasSource_dyk5t")
+sources/3 = SubResource("TileSetAtlasSource_ksmc1")
+sources/4 = SubResource("TileSetAtlasSource_ur8o1")
+sources/5 = SubResource("TileSetAtlasSource_ug3pj")
+sources/6 = SubResource("TileSetAtlasSource_mhjp2")
+sources/7 = SubResource("TileSetAtlasSource_ofia5")
+sources/8 = SubResource("TileSetAtlasSource_tdbn7")
+sources/9 = SubResource("TileSetAtlasSource_22cft")
+sources/10 = SubResource("TileSetAtlasSource_vgrmf")
+sources/11 = SubResource("TileSetAtlasSource_cjkth")
+sources/12 = SubResource("TileSetAtlasSource_g7ch2")
+sources/13 = SubResource("TileSetAtlasSource_5ecs4")
+sources/14 = SubResource("TileSetAtlasSource_bpdfy")
+sources/15 = SubResource("TileSetAtlasSource_ctl4w")
+sources/16 = SubResource("TileSetAtlasSource_vxfdc")
+sources/17 = SubResource("TileSetAtlasSource_nmfka")
+sources/18 = SubResource("TileSetAtlasSource_2qnw6")
+sources/19 = SubResource("TileSetAtlasSource_v10pw")
+sources/20 = SubResource("TileSetAtlasSource_t8li7")
+sources/21 = SubResource("TileSetAtlasSource_uy52i")
+sources/22 = SubResource("TileSetAtlasSource_e500u")
+sources/23 = SubResource("TileSetAtlasSource_ulybo")
+sources/24 = SubResource("TileSetAtlasSource_6wdv5")
+sources/25 = SubResource("TileSetAtlasSource_uncjd")
+sources/26 = SubResource("TileSetAtlasSource_xj6fk")
+sources/27 = SubResource("TileSetAtlasSource_7ij41")
+sources/28 = SubResource("TileSetAtlasSource_jaymj")
+sources/29 = SubResource("TileSetAtlasSource_fqfnf")
+sources/30 = SubResource("TileSetAtlasSource_m6rvm")
+sources/31 = SubResource("TileSetAtlasSource_u4ims")
+sources/32 = SubResource("TileSetAtlasSource_vgg4t")
+sources/33 = SubResource("TileSetAtlasSource_4ewgo")
+sources/34 = SubResource("TileSetAtlasSource_iucax")
+sources/35 = SubResource("TileSetAtlasSource_58r3s")
+sources/36 = SubResource("TileSetAtlasSource_e46jh")
+sources/37 = SubResource("TileSetAtlasSource_udywx")
+sources/38 = SubResource("TileSetAtlasSource_1pxhk")
+sources/39 = SubResource("TileSetAtlasSource_3dmr5")
+sources/40 = SubResource("TileSetAtlasSource_l4rhx")
+sources/41 = SubResource("TileSetAtlasSource_ovy0l")
+sources/42 = SubResource("TileSetAtlasSource_xwhjy")
+sources/43 = SubResource("TileSetAtlasSource_u6tmi")
+sources/44 = SubResource("TileSetAtlasSource_pgksf")
+sources/45 = SubResource("TileSetAtlasSource_74j05")
+sources/46 = SubResource("TileSetAtlasSource_tbfdr")
+sources/47 = SubResource("TileSetAtlasSource_l00s4")
+sources/48 = SubResource("TileSetAtlasSource_xn344")
+sources/49 = SubResource("TileSetAtlasSource_fh4w2")
+sources/50 = SubResource("TileSetAtlasSource_al7bm")
+sources/51 = SubResource("TileSetAtlasSource_5gv0k")
+sources/52 = SubResource("TileSetAtlasSource_xggs7")
+sources/53 = SubResource("TileSetAtlasSource_otur5")
+sources/54 = SubResource("TileSetAtlasSource_m4bow")
+sources/55 = SubResource("TileSetAtlasSource_w0nvm")
+sources/56 = SubResource("TileSetAtlasSource_m1fhs")
+sources/57 = SubResource("TileSetAtlasSource_2vmbh")
+sources/58 = SubResource("TileSetAtlasSource_1vtlj")
+sources/59 = SubResource("TileSetAtlasSource_75h24")
+sources/60 = SubResource("TileSetAtlasSource_exjfo")
+sources/61 = SubResource("TileSetAtlasSource_jd7ad")
+sources/62 = SubResource("TileSetAtlasSource_h8w0i")
+sources/63 = SubResource("TileSetAtlasSource_uiuwh")
+sources/64 = SubResource("TileSetAtlasSource_0fyn2")
+sources/65 = SubResource("TileSetAtlasSource_v8fm3")
+sources/66 = SubResource("TileSetAtlasSource_4ek02")
+sources/67 = SubResource("TileSetAtlasSource_m67yj")
+sources/68 = SubResource("TileSetAtlasSource_xyaul")
+sources/69 = SubResource("TileSetAtlasSource_70dx2")
+sources/70 = SubResource("TileSetAtlasSource_amm11")
+sources/71 = SubResource("TileSetAtlasSource_g4clj")
+sources/72 = SubResource("TileSetAtlasSource_47ujs")
+sources/73 = SubResource("TileSetAtlasSource_aan8t")
+sources/74 = SubResource("TileSetAtlasSource_rprif")
+sources/75 = SubResource("TileSetAtlasSource_yjsqy")
+sources/76 = SubResource("TileSetAtlasSource_5uxxr")
+sources/77 = SubResource("TileSetAtlasSource_rt8or")
+sources/78 = SubResource("TileSetAtlasSource_8cmmd")
+sources/79 = SubResource("TileSetAtlasSource_ayfam")
+sources/80 = SubResource("TileSetAtlasSource_n4yda")
+sources/81 = SubResource("TileSetAtlasSource_cl1ry")
+sources/82 = SubResource("TileSetAtlasSource_dm0k2")
+sources/83 = SubResource("TileSetAtlasSource_ymp14")
+sources/84 = SubResource("TileSetAtlasSource_n2you")
+sources/85 = SubResource("TileSetAtlasSource_tsanp")
+sources/86 = SubResource("TileSetAtlasSource_ixyi5")
+sources/87 = SubResource("TileSetAtlasSource_w2pdb")
+sources/88 = SubResource("TileSetAtlasSource_nqkni")
+sources/89 = SubResource("TileSetAtlasSource_bc2us")
+sources/90 = SubResource("TileSetAtlasSource_bgnfx")
+sources/91 = SubResource("TileSetAtlasSource_ktk87")
+sources/92 = SubResource("TileSetAtlasSource_iok7a")
+sources/93 = SubResource("TileSetAtlasSource_xht8a")
+sources/94 = SubResource("TileSetAtlasSource_a5tde")
+sources/95 = SubResource("TileSetAtlasSource_b8xei")
+sources/96 = SubResource("TileSetAtlasSource_hmmc8")
+sources/97 = SubResource("TileSetAtlasSource_lqar3")
+sources/98 = SubResource("TileSetAtlasSource_e6d6d")
+sources/99 = SubResource("TileSetAtlasSource_j0ne0")
+sources/100 = SubResource("TileSetAtlasSource_2t53p")
+sources/101 = SubResource("TileSetAtlasSource_ab8g5")
+sources/102 = SubResource("TileSetAtlasSource_8ut7s")
+sources/103 = SubResource("TileSetAtlasSource_khugl")
+sources/104 = SubResource("TileSetAtlasSource_wemrq")
+sources/105 = SubResource("TileSetAtlasSource_at5u2")
+sources/106 = SubResource("TileSetAtlasSource_74f7g")
+sources/107 = SubResource("TileSetAtlasSource_il8hg")
+sources/108 = SubResource("TileSetAtlasSource_mymcy")
+sources/109 = SubResource("TileSetAtlasSource_c1bii")
+sources/110 = SubResource("TileSetAtlasSource_yxtrm")
+sources/111 = SubResource("TileSetAtlasSource_s1bp8")
+sources/112 = SubResource("TileSetAtlasSource_ivojm")
+sources/113 = SubResource("TileSetAtlasSource_enfvt")
+sources/114 = SubResource("TileSetAtlasSource_6rnan")
+sources/115 = SubResource("TileSetAtlasSource_gr8ss")
+sources/116 = SubResource("TileSetAtlasSource_tvub5")
+sources/117 = SubResource("TileSetAtlasSource_1gh3l")
+sources/118 = SubResource("TileSetAtlasSource_sy8sk")
+sources/119 = SubResource("TileSetAtlasSource_v5pey")
+sources/120 = SubResource("TileSetAtlasSource_m2sd6")
+sources/121 = SubResource("TileSetAtlasSource_b685b")
+sources/122 = SubResource("TileSetAtlasSource_vfuq0")
+sources/123 = SubResource("TileSetAtlasSource_syk87")
+sources/124 = SubResource("TileSetAtlasSource_7wxwg")
+sources/125 = SubResource("TileSetAtlasSource_t8rml")
+sources/126 = SubResource("TileSetAtlasSource_7dorr")
+sources/127 = SubResource("TileSetAtlasSource_xabni")
+sources/128 = SubResource("TileSetAtlasSource_j6hr0")
+sources/129 = SubResource("TileSetAtlasSource_xoiqt")
+sources/130 = SubResource("TileSetAtlasSource_dhhq7")
+sources/131 = SubResource("TileSetAtlasSource_g6jxj")
+sources/132 = SubResource("TileSetAtlasSource_bevnr")
+sources/133 = SubResource("TileSetAtlasSource_gufpc")
+sources/134 = SubResource("TileSetAtlasSource_5bglu")
+sources/135 = SubResource("TileSetAtlasSource_tlhos")
+sources/136 = SubResource("TileSetAtlasSource_oqmtr")
+sources/137 = SubResource("TileSetAtlasSource_lbyq6")
+sources/138 = SubResource("TileSetAtlasSource_xtcie")
+sources/139 = SubResource("TileSetAtlasSource_b1ejo")
+sources/140 = SubResource("TileSetAtlasSource_y4juq")
+sources/141 = SubResource("TileSetAtlasSource_4tmcw")
+sources/142 = SubResource("TileSetAtlasSource_3w7wq")
+sources/143 = SubResource("TileSetAtlasSource_lfkko")
+sources/144 = SubResource("TileSetAtlasSource_21lfy")
+sources/145 = SubResource("TileSetAtlasSource_4yrax")
+sources/146 = SubResource("TileSetAtlasSource_xl5xi")
+sources/147 = SubResource("TileSetAtlasSource_taq0l")
+sources/148 = SubResource("TileSetAtlasSource_ixlhc")
+sources/149 = SubResource("TileSetAtlasSource_2smm3")
+sources/150 = SubResource("TileSetAtlasSource_7xewu")
+sources/151 = SubResource("TileSetAtlasSource_s65or")
+sources/152 = SubResource("TileSetAtlasSource_hegl4")
+sources/153 = SubResource("TileSetAtlasSource_ysy7g")
+sources/154 = SubResource("TileSetAtlasSource_og421")
+sources/155 = SubResource("TileSetAtlasSource_g6tkn")
+sources/156 = SubResource("TileSetAtlasSource_yswhy")
+sources/157 = SubResource("TileSetAtlasSource_qixsm")
+sources/158 = SubResource("TileSetAtlasSource_v72qf")
+sources/159 = SubResource("TileSetAtlasSource_2s002")
+sources/160 = SubResource("TileSetAtlasSource_fqf4a")
+sources/161 = SubResource("TileSetAtlasSource_le4gv")
+sources/162 = SubResource("TileSetAtlasSource_yb4m3")
+sources/163 = SubResource("TileSetAtlasSource_kqa2i")
+sources/164 = SubResource("TileSetAtlasSource_omtly")
+sources/165 = SubResource("TileSetAtlasSource_alaq5")
+sources/166 = SubResource("TileSetAtlasSource_v5nne")
+sources/167 = SubResource("TileSetAtlasSource_45s2h")
+sources/168 = SubResource("TileSetAtlasSource_qthk1")
+sources/169 = SubResource("TileSetAtlasSource_coyhl")
+sources/170 = SubResource("TileSetAtlasSource_eau7v")
+sources/171 = SubResource("TileSetAtlasSource_di3vd")
+sources/172 = SubResource("TileSetAtlasSource_8ygmb")
+sources/173 = SubResource("TileSetAtlasSource_5gh6p")
+sources/174 = SubResource("TileSetAtlasSource_qjnbx")
+sources/175 = SubResource("TileSetAtlasSource_f15hc")
+sources/176 = SubResource("TileSetAtlasSource_eo3bk")
+sources/177 = SubResource("TileSetAtlasSource_t4t8n")
+sources/178 = SubResource("TileSetAtlasSource_yjsal")
+sources/179 = SubResource("TileSetAtlasSource_t331l")
+sources/180 = SubResource("TileSetAtlasSource_i44x2")
+sources/181 = SubResource("TileSetAtlasSource_i2hp8")
+sources/182 = SubResource("TileSetAtlasSource_s06sl")
+sources/183 = SubResource("TileSetAtlasSource_e6rmv")
+sources/184 = SubResource("TileSetAtlasSource_vgi2p")
+sources/185 = SubResource("TileSetAtlasSource_ntv36")
+sources/186 = SubResource("TileSetAtlasSource_he1lc")
+sources/187 = SubResource("TileSetAtlasSource_sbdbh")
+sources/188 = SubResource("TileSetAtlasSource_2y33r")
+sources/189 = SubResource("TileSetAtlasSource_fbb4s")
+sources/190 = SubResource("TileSetAtlasSource_jahau")

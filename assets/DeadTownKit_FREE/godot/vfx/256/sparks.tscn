@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="sparks.tres" id="1_5jow7"]
+[ext_resource type="Script" path="../../iso_vfx.gd" id="2_c36ag"]
+
+[node name="sparks" type="AnimatedSprite2D" unique_id=892135734]
+sprite_frames = ExtResource("1_5jow7")
+autoplay = "default"
+centered = false
+offset = Vector2(-80, -90)
+script = ExtResource("2_c36ag")

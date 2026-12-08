@@ -1,0 +1,11 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="smoke.tres" id="1_5g7r4"]
+[ext_resource type="Script" path="../../iso_vfx.gd" id="2_glow2"]
+
+[node name="smoke" type="AnimatedSprite2D" unique_id=1503614287]
+sprite_frames = ExtResource("1_5g7r4")
+autoplay = "default"
+centered = false
+offset = Vector2(-32, -124)
+script = ExtResource("2_glow2")
